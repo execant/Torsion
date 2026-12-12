@@ -1,0 +1,21 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "#c:ingots/steel",
+    "W": "#minecraft:planks",
+    "s": "minecraft:stone",
+    "I": "torsion:impeller",
+    "d": "torsion:drill_bit",
+    "P": "torsion:base_panel",
+    "R": "torsion:steel_rod",
+    "N": "minecraft:netherrack"
+  },
+  "pattern": [
+    "SWS",
+    "sId",
+    "PRN"
+  ],
+  "result": {
+    "id": "torsion:extractor"
+  }
+}

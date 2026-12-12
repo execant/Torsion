@@ -1,0 +1,16 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "H": "torsion:railgun_head",
+    "A": "torsion:railgun_aiming_unit",
+    "B": "torsion:railgun_base"
+  },
+  "pattern": [
+    " H ",
+    " A ",
+    " B "
+  ],
+  "result": {
+    "id": "torsion:railgun"
+  }
+}

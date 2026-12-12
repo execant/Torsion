@@ -1,0 +1,33 @@
+Torsion
+Copyright (c) 2026 execant
+All rights reserved.
+
+Torsion's code, textures, models, text and other assets belong to
+execant. Except as allowed below, no part of Torsion may be copied,
+modified, redistributed or reused, in whole or in part, without written
+permission from execant.
+
+You may:
+
+- download Torsion from its official pages and play it, on your own or
+  on a server;
+- include it in a modpack, public or private, as long as the jar is
+  unmodified and the pack is free;
+- show it in videos, streams, screenshots and reviews, whether or not
+  they earn money;
+- read the source code and build it for your own use.
+
+You may not:
+
+- upload Torsion, or a modified copy of it, anywhere but its official
+  pages;
+- use its code, textures, models or text in another project;
+- sell Torsion, or charge for access to it.
+
+Torsion is an independent remake inspired by RotaryCraft, by Reika. It
+contains no code or assets from RotaryCraft and is not affiliated with
+or endorsed by its author.
+
+Torsion is provided as is, without warranty of any kind. execant is not
+liable for any damage that comes from using it, including lost or
+damaged worlds.

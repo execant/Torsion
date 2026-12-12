@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "p": "torsion:bedrock_alloy_ingot",
+    "s": "torsion:railgun_round_14"
+  },
+  "pattern": [
+    "ppp",
+    "psp",
+    "ppp"
+  ],
+  "result": {
+    "id": "torsion:railgun_round_15",
+    "count": 8
+  }
+}

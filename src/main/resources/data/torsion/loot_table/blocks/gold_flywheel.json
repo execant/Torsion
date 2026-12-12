@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "torsion:gold_flywheel",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "torsion:gold_flywheel",
+                  "properties": {
+                    "burst": "false"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "torsion:machine_mount"
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    }
+  ],
+  "random_sequence": "torsion:blocks/gold_flywheel"
+}

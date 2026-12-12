@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "torsion:block/flame_turret"
+    },
+    "hanging=true": {
+      "model": "torsion:block/flame_turret",
+      "x": 180
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "torsion:forging",
+  "key": {
+    "c": "torsion:cooling_fin",
+    "E": "torsion:tungsten_ingot",
+    "R": "torsion:bedrock_alloy_ingot",
+    "S": "#c:ingots/steel"
+  },
+  "pattern": [
+    "cEc",
+    "ERE",
+    "SES"
+  ],
+  "result": {
+    "id": "torsion:magnetostatic_upgrade_4"
+  },
+  "temperature": 1000,
+  "interval": 4
+}

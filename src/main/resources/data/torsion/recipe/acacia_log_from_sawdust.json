@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "W": "torsion:sawdust",
+    "D": "#c:dyes/orange"
+  },
+  "pattern": [
+    "WWD",
+    "WW "
+  ],
+  "result": {
+    "id": "minecraft:acacia_log"
+  }
+}

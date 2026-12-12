@@ -1,0 +1,8 @@
+{
+  "type": "torsion:melting",
+  "input": "torsion:filtered_sludge",
+  "fluid": "torsion:ethanol",
+  "amount": 1000,
+  "temperature": 180,
+  "energy": 9000
+}

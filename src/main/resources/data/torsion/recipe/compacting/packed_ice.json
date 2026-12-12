@@ -1,0 +1,11 @@
+{
+  "type": "torsion:compacting",
+  "input": "minecraft:ice",
+  "result": {
+    "id": "minecraft:packed_ice",
+    "count": 2
+  },
+  "pressure": 24000,
+  "temperature": -80,
+  "stage": 1
+}

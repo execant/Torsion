@@ -1,0 +1,14 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "W": "torsion:depleted_uranium_flywheel_core",
+    "M": "torsion:machine_mount"
+  },
+  "pattern": [
+    "W",
+    "M"
+  ],
+  "result": {
+    "id": "torsion:depleted_uranium_flywheel"
+  }
+}

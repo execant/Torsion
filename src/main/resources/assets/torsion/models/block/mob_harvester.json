@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "torsion:block/mob_harvester_side",
+    "top": "torsion:block/mob_harvester_top",
+    "bottom": "torsion:block/mob_harvester_bottom"
+  }
+}

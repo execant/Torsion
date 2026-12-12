@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "S": "torsion:spring_tungsten_ingot",
+    "s": "torsion:tungsten_rod"
+  },
+  "pattern": [
+    "  s",
+    " S ",
+    "s  "
+  ],
+  "result": {
+    "id": "torsion:tungsten_shaft_core"
+  }
+}

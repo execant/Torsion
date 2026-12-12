@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "S": "torsion:high_temperature_combustor",
+    "E": "torsion:bedrock_dust",
+    "I": "torsion:igniter",
+    "R": "torsion:compound_turbine"
+  },
+  "pattern": [
+    "SEI",
+    "ERE",
+    "SEI"
+  ],
+  "result": {
+    "id": "torsion:afterburner_upgrade"
+  }
+}

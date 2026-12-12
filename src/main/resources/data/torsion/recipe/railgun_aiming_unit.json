@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "R": "torsion:radar_unit",
+    "C": "torsion:circuit_board",
+    "s": "#c:ingots/steel",
+    "d": "minecraft:diamond",
+    "g": "torsion:alternator"
+  },
+  "pattern": [
+    "sds",
+    "CRC",
+    "sgs"
+  ],
+  "result": {
+    "id": "torsion:railgun_aiming_unit"
+  }
+}

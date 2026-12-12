@@ -1,0 +1,8 @@
+{
+  "type": "torsion:grinding",
+  "input": "minecraft:chest",
+  "result": {
+    "id": "torsion:sawdust",
+    "count": 32
+  }
+}

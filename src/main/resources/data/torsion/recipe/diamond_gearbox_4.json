@@ -1,0 +1,17 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "G": "torsion:diamond_gear_unit_4",
+    "M": "torsion:machine_mount"
+  },
+  "pattern": [
+    "G",
+    "M"
+  ],
+  "result": {
+    "id": "torsion:diamond_gearbox",
+    "components": {
+      "torsion:ratio": 4
+    }
+  }
+}

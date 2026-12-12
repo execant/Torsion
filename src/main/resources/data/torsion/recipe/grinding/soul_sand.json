@@ -1,0 +1,7 @@
+{
+  "type": "torsion:grinding",
+  "input": "minecraft:soul_sand",
+  "result": {
+    "id": "torsion:tar"
+  }
+}

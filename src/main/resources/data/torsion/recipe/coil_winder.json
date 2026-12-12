@@ -1,0 +1,17 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "s": "#c:ingots/steel",
+    "h": "torsion:steel_shaft",
+    "g": "torsion:steel_gear_unit_2",
+    "p": "torsion:base_panel"
+  },
+  "pattern": [
+    " ss",
+    " hg",
+    "ppp"
+  ],
+  "result": {
+    "id": "torsion:coil_winder"
+  }
+}

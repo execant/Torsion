@@ -1,0 +1,17 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "#c:ingots/steel",
+    "p": "torsion:pipe",
+    "I": "torsion:impeller"
+  },
+  "pattern": [
+    " S ",
+    " p ",
+    " I "
+  ],
+  "result": {
+    "id": "torsion:sprinkler",
+    "count": 4
+  }
+}

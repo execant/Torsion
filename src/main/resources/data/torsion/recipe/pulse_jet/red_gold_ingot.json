@@ -1,0 +1,8 @@
+{
+  "type": "torsion:pulse_jet",
+  "input": "torsion:red_gold_dust",
+  "result": {
+    "id": "torsion:red_gold_ingot"
+  },
+  "temperature": 400
+}

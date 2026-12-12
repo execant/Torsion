@@ -1,0 +1,16 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "#c:ingots/steel",
+    "D": "torsion:drill_bit",
+    "P": "torsion:base_panel"
+  },
+  "pattern": [
+    "PSP",
+    "PDP",
+    "PSP"
+  ],
+  "result": {
+    "id": "torsion:drop_processor"
+  }
+}

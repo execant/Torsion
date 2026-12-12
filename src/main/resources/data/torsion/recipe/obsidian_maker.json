@@ -1,0 +1,18 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "#c:ingots/steel",
+    "g": "minecraft:glass_pane",
+    "P": "torsion:pipe",
+    "M": "torsion:mixer",
+    "B": "torsion:base_panel"
+  },
+  "pattern": [
+    "SgS",
+    "PMP",
+    "BBB"
+  ],
+  "result": {
+    "id": "torsion:obsidian_maker"
+  }
+}

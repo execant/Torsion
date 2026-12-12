@@ -1,0 +1,53 @@
+{
+  "engine.electric": {
+    "subtitle": "subtitles.torsion.engine.electric",
+    "sounds": [
+      "minecraft:block/beacon/ambient"
+    ]
+  },
+  "engine.combustion": {
+    "subtitle": "subtitles.torsion.engine.combustion",
+    "sounds": [
+      "minecraft:minecart/inside"
+    ]
+  },
+  "engine.steam": {
+    "subtitle": "subtitles.torsion.engine.steam",
+    "sounds": [
+      "minecraft:block/bubble_column/upwards_ambient2"
+    ]
+  },
+  "engine.hydrokinetic": {
+    "subtitle": "subtitles.torsion.engine.hydrokinetic",
+    "sounds": [
+      "minecraft:liquid/water"
+    ]
+  },
+  "engine.wind": {
+    "subtitle": "subtitles.torsion.engine.wind",
+    "sounds": [
+      "minecraft:item/elytra/elytra_loop"
+    ]
+  },
+  "engine.microturbine": {
+    "subtitle": "subtitles.torsion.engine.microturbine",
+    "sounds": [
+      "minecraft:minecart/base"
+    ]
+  },
+  "engine.gas_turbine": {
+    "subtitle": "subtitles.torsion.engine.gas_turbine",
+    "sounds": [
+      "minecraft:mob/blaze/breathe1",
+      "minecraft:mob/blaze/breathe2",
+      "minecraft:mob/blaze/breathe3",
+      "minecraft:mob/blaze/breathe4"
+    ]
+  },
+  "engine.magnetostatic": {
+    "subtitle": "subtitles.torsion.engine.magnetostatic",
+    "sounds": [
+      "minecraft:block/conduit/ambient"
+    ]
+  }
+}

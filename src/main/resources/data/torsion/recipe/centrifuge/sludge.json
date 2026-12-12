@@ -1,0 +1,25 @@
+{
+  "type": "torsion:centrifuge",
+  "input": "torsion:sludge",
+  "outputs": [
+    {
+      "result": {
+        "id": "torsion:filtered_sludge"
+      },
+      "chance": 80
+    },
+    {
+      "result": {
+        "id": "torsion:filtered_sludge"
+      },
+      "chance": 20
+    },
+    {
+      "result": {
+        "id": "torsion:compost"
+      },
+      "chance": 25
+    }
+  ],
+  "per_operation": 2
+}

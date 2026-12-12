@@ -1,0 +1,16 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "N": "minecraft:nether_bricks",
+    "G": "#c:glass_blocks"
+  },
+  "pattern": [
+    "NGN",
+    "NGN",
+    "NGN"
+  ],
+  "result": {
+    "id": "torsion:suction_pipe",
+    "count": 4
+  }
+}

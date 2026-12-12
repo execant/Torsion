@@ -1,0 +1,14 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "#c:ingots/steel",
+    "P": "torsion:pipe"
+  },
+  "pattern": [
+    "SPS",
+    "S S"
+  ],
+  "result": {
+    "id": "torsion:spiller"
+  }
+}

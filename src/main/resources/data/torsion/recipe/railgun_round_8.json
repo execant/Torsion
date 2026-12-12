@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "p": "minecraft:iron_ingot",
+    "s": "torsion:railgun_round_7"
+  },
+  "pattern": [
+    "p p",
+    " s ",
+    "p p"
+  ],
+  "result": {
+    "id": "torsion:railgun_round_8",
+    "count": 8
+  }
+}

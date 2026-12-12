@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "G": "torsion:power_module",
+    "L": "torsion:linear_induction_motor"
+  },
+  "pattern": [
+    "LLL",
+    "LGL",
+    "LLL"
+  ],
+  "result": {
+    "id": "torsion:railgun_head"
+  }
+}

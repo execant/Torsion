@@ -1,0 +1,8 @@
+{
+  "type": "torsion:pulse_jet",
+  "input": "minecraft:obsidian",
+  "result": {
+    "id": "torsion:blast_glass"
+  },
+  "temperature": 850
+}

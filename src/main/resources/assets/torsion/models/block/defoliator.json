@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "torsion:block/defoliator_side",
+    "top": "torsion:block/defoliator_top",
+    "bottom": "torsion:block/defoliator_bottom"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "torsion:diamond_shaft_core"
+  ],
+  "result": {
+    "id": "minecraft:diamond"
+  }
+}

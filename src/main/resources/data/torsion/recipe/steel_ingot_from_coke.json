@@ -1,0 +1,24 @@
+{
+  "type": "torsion:alloying",
+  "main": "minecraft:iron_ingot",
+  "primary": {
+    "item": "torsion:coke",
+    "rate": 1.0
+  },
+  "secondary": {
+    "item": "minecraft:gunpowder",
+    "rate": 0.018
+  },
+  "tertiary": {
+    "item": "minecraft:sand",
+    "rate": 0.001
+  },
+  "temperature": 600,
+  "results": [
+    {
+      "id": "torsion:steel_ingot"
+    }
+  ],
+  "bonus": 1.0,
+  "experience": 0.6
+}

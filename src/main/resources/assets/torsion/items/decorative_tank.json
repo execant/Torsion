@@ -1,0 +1,48 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:block_state",
+    "block_state_property": "resistant",
+    "cases": [
+      {
+        "when": "true",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:block_state",
+          "block_state_property": "clear",
+          "cases": [
+            {
+              "when": "true",
+              "model": {
+                "type": "minecraft:model",
+                "model": "torsion:item/decorative_tank_clear_resistant"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "torsion:item/decorative_tank_resistant"
+          }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:select",
+      "property": "minecraft:block_state",
+      "block_state_property": "clear",
+      "cases": [
+        {
+          "when": "true",
+          "model": {
+            "type": "minecraft:model",
+            "model": "torsion:item/decorative_tank_clear"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "torsion:item/decorative_tank"
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "torsion:block/heat_ray_side",
+    "north": "torsion:block/heat_ray_front",
+    "south": "torsion:block/heat_ray_back",
+    "east": "torsion:block/heat_ray_side",
+    "west": "torsion:block/heat_ray_side",
+    "up": "torsion:block/heat_ray_side",
+    "down": "torsion:block/heat_ray_side"
+  }
+}

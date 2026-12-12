@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "s": "#c:ingots/steel",
+    "G": "minecraft:glowstone",
+    "r": "minecraft:redstone",
+    "e": "minecraft:ender_pearl"
+  },
+  "pattern": [
+    " e ",
+    "rGr",
+    "sss"
+  ],
+  "result": {
+    "id": "torsion:range_finder"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "type": "torsion:centrifuge",
+  "input": "minecraft:dirt",
+  "outputs": [
+    {
+      "result": {
+        "id": "minecraft:sand"
+      },
+      "chance": 80
+    },
+    {
+      "result": {
+        "id": "minecraft:clay"
+      },
+      "chance": 10
+    },
+    {
+      "result": {
+        "id": "minecraft:wheat_seeds"
+      },
+      "chance": 2
+    },
+    {
+      "result": {
+        "id": "minecraft:pumpkin_seeds"
+      },
+      "chance": 0.125
+    },
+    {
+      "result": {
+        "id": "minecraft:melon_seeds"
+      },
+      "chance": 0.125
+    },
+    {
+      "result": {
+        "id": "minecraft:oak_sapling"
+      },
+      "chance": 0.03125
+    },
+    {
+      "result": {
+        "id": "minecraft:short_grass"
+      },
+      "chance": 0.0625
+    }
+  ]
+}

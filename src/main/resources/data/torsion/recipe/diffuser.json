@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "S": "#c:ingots/steel"
+  },
+  "pattern": [
+    " SS",
+    "S  ",
+    " SS"
+  ],
+  "result": {
+    "id": "torsion:diffuser"
+  }
+}

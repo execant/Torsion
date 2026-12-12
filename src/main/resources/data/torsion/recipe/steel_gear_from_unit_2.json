@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "torsion:steel_gear_unit_2"
+  ],
+  "result": {
+    "id": "torsion:steel_gear",
+    "count": 2
+  }
+}

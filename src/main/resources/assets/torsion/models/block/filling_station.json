@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "torsion:block/filling_station_side",
+    "north": "torsion:block/filling_station_back",
+    "south": "torsion:block/filling_station_front",
+    "east": "torsion:block/filling_station_side",
+    "west": "torsion:block/filling_station_side",
+    "up": "torsion:block/filling_station_side",
+    "down": "torsion:block/filling_station_side"
+  }
+}

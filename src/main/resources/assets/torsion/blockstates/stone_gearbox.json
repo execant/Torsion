@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "torsion:block/stone_gearbox"
+    },
+    "facing=east": {
+      "model": "torsion:block/stone_gearbox",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "torsion:block/stone_gearbox",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "torsion:block/stone_gearbox",
+      "y": 270
+    }
+  }
+}

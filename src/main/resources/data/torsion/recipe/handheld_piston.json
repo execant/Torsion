@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "s": "#c:ingots/steel",
+    "P": "minecraft:piston",
+    "R": "minecraft:redstone_block",
+    "g": "minecraft:glowstone_dust"
+  },
+  "pattern": [
+    " sP",
+    "sRs",
+    "gs "
+  ],
+  "result": {
+    "id": "torsion:handheld_piston"
+  }
+}

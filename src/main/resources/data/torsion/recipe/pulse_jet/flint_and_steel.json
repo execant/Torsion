@@ -1,0 +1,8 @@
+{
+  "type": "torsion:pulse_jet",
+  "input": "minecraft:flint_and_steel",
+  "result": {
+    "id": "minecraft:iron_ingot"
+  },
+  "temperature": 769
+}

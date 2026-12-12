@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "torsion:block/weather_controller"
+    }
+  }
+}

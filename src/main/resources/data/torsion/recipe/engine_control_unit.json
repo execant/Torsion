@@ -1,0 +1,17 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "#c:ingots/steel",
+    "C": "torsion:circuit_board",
+    "G": "minecraft:gold_ingot",
+    "R": "minecraft:redstone"
+  },
+  "pattern": [
+    "SCS",
+    "SGS",
+    "SRS"
+  ],
+  "result": {
+    "id": "torsion:engine_control_unit"
+  }
+}

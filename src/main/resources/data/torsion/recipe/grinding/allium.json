@@ -1,0 +1,8 @@
+{
+  "type": "torsion:grinding",
+  "input": "minecraft:allium",
+  "result": {
+    "id": "minecraft:magenta_dye",
+    "count": 6
+  }
+}

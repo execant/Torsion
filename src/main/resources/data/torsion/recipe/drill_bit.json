@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "S": "#c:ingots/steel"
+  },
+  "pattern": [
+    "SSS",
+    "SSS",
+    " S "
+  ],
+  "result": {
+    "id": "torsion:drill_bit"
+  }
+}

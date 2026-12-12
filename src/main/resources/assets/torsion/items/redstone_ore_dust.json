@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "torsion:item/redstone_ore_dust"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": "#c:ingots/steel"
+  },
+  "pattern": [
+    " B",
+    "B "
+  ],
+  "result": {
+    "id": "torsion:steel_shears"
+  }
+}

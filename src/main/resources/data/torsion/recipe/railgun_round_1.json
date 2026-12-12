@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "p": "#minecraft:planks",
+    "s": "torsion:railgun_round_0"
+  },
+  "pattern": [
+    "p  ",
+    " s ",
+    "  p"
+  ],
+  "result": {
+    "id": "torsion:railgun_round_1",
+    "count": 8
+  }
+}

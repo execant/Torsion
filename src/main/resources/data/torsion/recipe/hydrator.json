@@ -1,0 +1,17 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "#c:ingots/steel",
+    "l": "minecraft:ladder",
+    "w": "#minecraft:planks",
+    "P": "torsion:base_panel"
+  },
+  "pattern": [
+    "SlS",
+    "w w",
+    "PwP"
+  ],
+  "result": {
+    "id": "torsion:hydrator"
+  }
+}

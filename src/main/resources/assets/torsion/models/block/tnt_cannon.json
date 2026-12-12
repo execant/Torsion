@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "torsion:block/tnt_cannon_side",
+    "top": "torsion:block/tnt_cannon_top",
+    "bottom": "torsion:block/tnt_cannon_bottom"
+  }
+}

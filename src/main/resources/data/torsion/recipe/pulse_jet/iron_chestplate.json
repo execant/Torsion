@@ -1,0 +1,9 @@
+{
+  "type": "torsion:pulse_jet",
+  "input": "minecraft:iron_chestplate",
+  "result": {
+    "id": "minecraft:iron_ingot",
+    "count": 8
+  },
+  "temperature": 769
+}

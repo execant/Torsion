@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "W": "#c:ingots/depleted_uranium",
+    "G": "torsion:steel_gear"
+  },
+  "pattern": [
+    "WWW",
+    "WGW",
+    "WWW"
+  ],
+  "result": {
+    "id": "torsion:depleted_uranium_flywheel_core"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:ingots/depleted_uranium"
+      }
+    }
+  ]
+}

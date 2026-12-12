@@ -1,0 +1,8 @@
+{
+  "type": "torsion:grinding",
+  "input": "minecraft:note_block",
+  "result": {
+    "id": "torsion:sawdust",
+    "count": 32
+  }
+}

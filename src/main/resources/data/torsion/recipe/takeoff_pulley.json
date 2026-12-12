@@ -1,0 +1,17 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "B": "torsion:pulley",
+    "S": "torsion:steel_shaft",
+    "g": "torsion:steel_gear"
+  },
+  "pattern": [
+    " B ",
+    "SgS",
+    " B "
+  ],
+  "result": {
+    "id": "torsion:takeoff_pulley",
+    "count": 2
+  }
+}

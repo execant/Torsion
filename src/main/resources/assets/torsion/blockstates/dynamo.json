@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "torsion:block/dynamo"
+    },
+    "facing=east": {
+      "model": "torsion:block/dynamo",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "torsion:block/dynamo",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "torsion:block/dynamo",
+      "y": 270
+    },
+    "facing=up": {
+      "model": "torsion:block/dynamo",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "torsion:block/dynamo",
+      "x": 90
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "W": "torsion:sawdust",
+    "D": "#c:dyes/brown"
+  },
+  "pattern": [
+    "WWD",
+    "WW "
+  ],
+  "result": {
+    "id": "minecraft:dark_oak_log"
+  }
+}

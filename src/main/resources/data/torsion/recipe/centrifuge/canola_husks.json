@@ -1,0 +1,10 @@
+{
+  "type": "torsion:centrifuge",
+  "input": "torsion:canola_husks",
+  "outputs": [],
+  "fluid": {
+    "fluid": "torsion:lubricant",
+    "amount": 90,
+    "chance": 100
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "#c:ingots/steel",
+    "G": "#c:glass_blocks",
+    "B": "minecraft:lapis_block"
+  },
+  "pattern": [
+    "SGS",
+    "BGB",
+    "SGS"
+  ],
+  "result": {
+    "id": "torsion:separator_pipe",
+    "count": 4
+  }
+}

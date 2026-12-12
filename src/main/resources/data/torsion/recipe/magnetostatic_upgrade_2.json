@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "S": "#c:ingots/steel",
+    "C": "torsion:red_gold_ingot",
+    "E": "torsion:tungsten_shaft_core",
+    "R": "torsion:gold_coil"
+  },
+  "pattern": [
+    "SCS",
+    "ERE",
+    "SCS"
+  ],
+  "result": {
+    "id": "torsion:magnetostatic_upgrade_2"
+  }
+}

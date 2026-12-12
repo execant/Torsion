@@ -1,0 +1,14 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "W": "torsion:iron_flywheel_core",
+    "M": "torsion:machine_mount"
+  },
+  "pattern": [
+    "W",
+    "M"
+  ],
+  "result": {
+    "id": "torsion:iron_flywheel"
+  }
+}

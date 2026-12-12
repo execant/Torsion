@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": "torsion:base_panel",
+    "e": "torsion:red_gold_ingot",
+    "t": "torsion:tungsten_ingot",
+    "E": "torsion:bedrock_alloy_ingot"
+  },
+  "pattern": [
+    "BeB",
+    "tEt",
+    "BeB"
+  ],
+  "result": {
+    "id": "torsion:flux_upgrade"
+  }
+}

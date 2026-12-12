@@ -1,0 +1,8 @@
+{
+  "type": "torsion:pulse_jet",
+  "input": "minecraft:diamond_shovel",
+  "result": {
+    "id": "minecraft:diamond"
+  },
+  "temperature": 850
+}

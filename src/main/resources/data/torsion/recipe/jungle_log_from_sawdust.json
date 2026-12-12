@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "W": "torsion:sawdust",
+    "D": "#c:dyes/red"
+  },
+  "pattern": [
+    "WWD",
+    "WW "
+  ],
+  "result": {
+    "id": "minecraft:jungle_log"
+  }
+}

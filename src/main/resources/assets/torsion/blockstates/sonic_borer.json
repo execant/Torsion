@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "torsion:block/sonic_borer"
+    },
+    "facing=east": {
+      "model": "torsion:block/sonic_borer",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "torsion:block/sonic_borer",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "torsion:block/sonic_borer",
+      "y": 270
+    },
+    "facing=up": {
+      "model": "torsion:block/sonic_borer",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "torsion:block/sonic_borer",
+      "x": 90
+    }
+  }
+}

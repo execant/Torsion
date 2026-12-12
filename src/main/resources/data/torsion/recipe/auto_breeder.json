@@ -1,0 +1,13 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "P": "torsion:base_panel"
+  },
+  "pattern": [
+    "P P",
+    "PPP"
+  ],
+  "result": {
+    "id": "torsion:auto_breeder"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "torsion:alloying",
+  "main": "torsion:spring_steel_ingot",
+  "primary": {
+    "item": "torsion:tungsten_flakes",
+    "rate": 0.05
+  },
+  "tertiary": {
+    "item": "minecraft:obsidian",
+    "rate": 0.2
+  },
+  "temperature": 1100,
+  "results": [
+    {
+      "id": "torsion:spring_tungsten_ingot"
+    }
+  ]
+}

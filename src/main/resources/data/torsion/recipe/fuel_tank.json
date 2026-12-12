@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "s": "#c:ingots/steel",
+    "B": "torsion:base_panel",
+    "G": "minecraft:glass",
+    "P": "torsion:pipe"
+  },
+  "pattern": [
+    "sBs",
+    "BGB",
+    "sPs"
+  ],
+  "result": {
+    "id": "torsion:fuel_tank"
+  }
+}

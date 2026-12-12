@@ -1,0 +1,8 @@
+{
+  "type": "torsion:pulse_jet",
+  "input": "minecraft:golden_shovel",
+  "result": {
+    "id": "minecraft:gold_ingot"
+  },
+  "temperature": 532
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "side": "torsion:block/engine_control_unit_side",
+    "end": "torsion:block/engine_control_unit_top"
+  }
+}

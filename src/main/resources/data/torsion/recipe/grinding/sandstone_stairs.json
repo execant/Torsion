@@ -1,0 +1,8 @@
+{
+  "type": "torsion:grinding",
+  "input": "minecraft:sandstone_stairs",
+  "result": {
+    "id": "minecraft:sand",
+    "count": 6
+  }
+}

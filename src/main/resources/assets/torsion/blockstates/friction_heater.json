@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "torsion:block/friction_heater"
+    },
+    "facing=east": {
+      "model": "torsion:block/friction_heater",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "torsion:block/friction_heater",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "torsion:block/friction_heater",
+      "y": 270
+    }
+  }
+}

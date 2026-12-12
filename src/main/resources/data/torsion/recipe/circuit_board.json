@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "P": "#c:ingots/steel",
+    "G": "minecraft:gold_ingot",
+    "R": "minecraft:redstone",
+    "E": "minecraft:ender_pearl"
+  },
+  "pattern": [
+    "PGP",
+    "RER",
+    "GPG"
+  ],
+  "result": {
+    "id": "torsion:circuit_board",
+    "count": 2
+  }
+}

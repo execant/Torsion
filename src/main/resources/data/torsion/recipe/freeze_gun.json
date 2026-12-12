@@ -1,0 +1,17 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "s": "#c:ingots/steel",
+    "i": "minecraft:ice",
+    "g": "torsion:steel_gear_unit_2",
+    "b": "torsion:railgun_base"
+  },
+  "pattern": [
+    " ss",
+    "iig",
+    "sb "
+  ],
+  "result": {
+    "id": "torsion:freeze_gun"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "g": "torsion:steel_gear_unit_2",
+    "G": "torsion:steel_gear",
+    "S": "torsion:steel_rod",
+    "B": "torsion:steel_bearing"
+  },
+  "pattern": [
+    " g ",
+    "SBS",
+    " G "
+  ],
+  "result": {
+    "id": "torsion:brake"
+  }
+}

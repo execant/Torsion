@@ -1,0 +1,16 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "#c:ingots/steel",
+    "G": "#c:glass_blocks/colorless",
+    "g": "minecraft:glowstone"
+  },
+  "pattern": [
+    "SGS",
+    "GgG",
+    "SGS"
+  ],
+  "result": {
+    "id": "torsion:lamp"
+  }
+}

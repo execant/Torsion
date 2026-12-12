@@ -1,0 +1,8 @@
+{
+  "type": "torsion:melting",
+  "input": "#c:stones",
+  "fluid": "minecraft:lava",
+  "amount": 1000,
+  "temperature": 1000,
+  "energy": 5200000
+}

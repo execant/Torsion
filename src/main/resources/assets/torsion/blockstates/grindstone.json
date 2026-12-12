@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "torsion:block/grindstone"
+    },
+    "facing=east": {
+      "model": "torsion:block/grindstone",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "torsion:block/grindstone",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "torsion:block/grindstone",
+      "y": 270
+    }
+  }
+}

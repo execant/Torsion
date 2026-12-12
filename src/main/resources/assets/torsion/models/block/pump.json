@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "front": "torsion:block/pump_front",
+    "side": "torsion:block/pump_side",
+    "top": "torsion:block/pump_top",
+    "bottom": "torsion:block/pump_bottom"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "#c:ingots/steel",
+    "B": "torsion:base_panel",
+    "D": "minecraft:dispenser"
+  },
+  "pattern": [
+    "SSS",
+    "BDB",
+    "SBS"
+  ],
+  "result": {
+    "id": "torsion:arrow_gun"
+  }
+}

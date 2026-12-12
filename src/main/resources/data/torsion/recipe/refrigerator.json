@@ -1,0 +1,19 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "#c:ingots/steel",
+    "P": "torsion:pipe",
+    "C": "torsion:compressor",
+    "c": "torsion:condenser",
+    "D": "torsion:diffuser",
+    "p": "torsion:base_panel"
+  },
+  "pattern": [
+    "SPS",
+    "CcD",
+    "pPp"
+  ],
+  "result": {
+    "id": "torsion:refrigerator"
+  }
+}

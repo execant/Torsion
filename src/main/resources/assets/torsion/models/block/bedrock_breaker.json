@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "torsion:block/bedrock_breaker_side",
+    "north": "torsion:block/bedrock_breaker_front",
+    "south": "torsion:block/bedrock_breaker_back",
+    "east": "torsion:block/bedrock_breaker_side",
+    "west": "torsion:block/bedrock_breaker_side",
+    "up": "torsion:block/bedrock_breaker_side",
+    "down": "torsion:block/bedrock_breaker_side"
+  }
+}

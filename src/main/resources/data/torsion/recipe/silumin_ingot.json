@@ -1,0 +1,14 @@
+{
+  "type": "torsion:alloying",
+  "main": "#c:ingots/aluminum",
+  "primary": {
+    "item": "torsion:silicon_dust",
+    "rate": 0.2
+  },
+  "temperature": 900,
+  "results": [
+    {
+      "id": "torsion:silumin_ingot"
+    }
+  ]
+}

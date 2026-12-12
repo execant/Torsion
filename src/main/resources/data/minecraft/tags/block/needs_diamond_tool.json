@@ -1,0 +1,11 @@
+{
+  "values": [
+    "torsion:bedrock_shaft",
+    "torsion:bedrock_gearbox",
+    "torsion:bedrock_alloy_block",
+    "torsion:bedrock_flywheel",
+    "torsion:bedrock_spring_accumulator",
+    "torsion:bedrock_pipe",
+    "torsion:blast_shielding"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "torsion:grinding",
+  "input": "torsion:aluminum_ingot",
+  "result": {
+    "id": "torsion:aluminum_powder"
+  }
+}

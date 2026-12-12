@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "torsion:block/light_bridge"
+    },
+    "facing=east": {
+      "model": "torsion:block/light_bridge",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "torsion:block/light_bridge",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "torsion:block/light_bridge",
+      "y": 270
+    }
+  }
+}

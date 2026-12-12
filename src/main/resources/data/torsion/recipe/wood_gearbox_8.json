@@ -1,0 +1,17 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "M": "#minecraft:planks",
+    "G": "torsion:wood_gear_unit_8"
+  },
+  "pattern": [
+    "MGM",
+    "MMM"
+  ],
+  "result": {
+    "id": "torsion:wood_gearbox",
+    "components": {
+      "torsion:ratio": 8
+    }
+  }
+}

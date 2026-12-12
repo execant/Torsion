@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "p": "minecraft:stone",
+    "s": "torsion:railgun_round_3"
+  },
+  "pattern": [
+    "p  ",
+    " s ",
+    "  p"
+  ],
+  "result": {
+    "id": "torsion:railgun_round_4",
+    "count": 8
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "s": "#c:ingots/steel",
+    "c": "torsion:lcd_screen",
+    "n": "torsion:sonar_unit",
+    "r": "torsion:radar_unit"
+  },
+  "pattern": [
+    " nr",
+    "scs",
+    " s "
+  ],
+  "result": {
+    "id": "torsion:motion_tracker"
+  }
+}

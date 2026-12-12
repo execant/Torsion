@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "S": "#c:ingots/steel",
+    "G": "minecraft:glass_pane"
+  },
+  "pattern": [
+    "SGS",
+    "GGG",
+    "SGS"
+  ],
+  "result": {
+    "id": "torsion:decorative_tank",
+    "count": 4
+  }
+}

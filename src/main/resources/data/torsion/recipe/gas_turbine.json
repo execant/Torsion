@@ -1,0 +1,20 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "torsion:silumin_ingot",
+    "D": "torsion:diffuser",
+    "C": "torsion:compound_compressor",
+    "c": "torsion:high_temperature_combustor",
+    "T": "torsion:compound_turbine",
+    "P": "torsion:base_panel",
+    "s": "torsion:steel_rod"
+  },
+  "pattern": [
+    "DCS",
+    "ScS",
+    "PTs"
+  ],
+  "result": {
+    "id": "torsion:gas_turbine"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "torsion:compacting",
+  "input": "torsion:prismane",
+  "result": {
+    "id": "torsion:lonsdaleite",
+    "count": 2
+  },
+  "pressure": 550000,
+  "temperature": 800,
+  "stage": 3
+}

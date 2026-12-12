@@ -1,0 +1,18 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "I": "#c:ingots/steel",
+    "S": "torsion:steel_rod",
+    "P": "torsion:base_panel",
+    "G": "torsion:steel_gear"
+  },
+  "pattern": [
+    "ISP",
+    "SGP",
+    "ISP"
+  ],
+  "result": {
+    "id": "torsion:splitter",
+    "count": 2
+  }
+}

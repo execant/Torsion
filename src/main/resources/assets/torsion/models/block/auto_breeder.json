@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "torsion:block/auto_breeder_side",
+    "top": "torsion:block/auto_breeder_top",
+    "bottom": "torsion:block/auto_breeder_bottom"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "#c:ingots/steel",
+    "p": "torsion:pipe",
+    "i": "torsion:impeller",
+    "R": "torsion:reservoir",
+    "B": "torsion:base_panel"
+  },
+  "pattern": [
+    "ppS",
+    " iR",
+    "ppB"
+  ],
+  "result": {
+    "id": "torsion:filling_station"
+  }
+}

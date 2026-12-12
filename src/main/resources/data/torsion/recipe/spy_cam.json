@@ -1,0 +1,18 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "#c:ingots/steel",
+    "C": "torsion:circuit_board",
+    "P": "torsion:base_panel",
+    "R": "minecraft:redstone",
+    "G": "minecraft:glass_pane"
+  },
+  "pattern": [
+    "SCS",
+    "PRP",
+    "SGS"
+  ],
+  "result": {
+    "id": "torsion:spy_cam"
+  }
+}

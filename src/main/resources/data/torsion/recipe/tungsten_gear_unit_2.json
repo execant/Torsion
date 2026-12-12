@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "G": "torsion:tungsten_gear",
+    "B": "torsion:tungsten_rod"
+  },
+  "pattern": [
+    " GB",
+    "BG "
+  ],
+  "result": {
+    "id": "torsion:tungsten_gear_unit_2"
+  }
+}

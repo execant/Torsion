@@ -1,0 +1,9 @@
+{
+  "type": "torsion:pulse_jet",
+  "input": "torsion:steel_boots",
+  "result": {
+    "id": "torsion:steel_ingot",
+    "count": 4
+  },
+  "temperature": 685
+}

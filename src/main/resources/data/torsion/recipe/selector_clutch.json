@@ -1,0 +1,17 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "P": "torsion:base_panel",
+    "S": "torsion:steel_rod",
+    "G": "torsion:steel_gear_unit_2",
+    "R": "minecraft:redstone"
+  },
+  "pattern": [
+    "PSP",
+    "SGS",
+    "RSR"
+  ],
+  "result": {
+    "id": "torsion:selector_clutch"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "P": "torsion:base_panel"
+  },
+  "pattern": [
+    "P P",
+    "P P",
+    "PPP"
+  ],
+  "result": {
+    "id": "torsion:reservoir"
+  }
+}

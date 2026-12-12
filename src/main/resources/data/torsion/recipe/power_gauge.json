@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "S": "#c:ingots/steel",
+    "E": "minecraft:redstone",
+    "W": "#minecraft:planks"
+  },
+  "pattern": [
+    " W ",
+    "WEW",
+    "SSS"
+  ],
+  "result": {
+    "id": "torsion:power_gauge"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "torsion:crystallizing",
+  "fluid": "minecraft:water",
+  "amount": 1000,
+  "result": {
+    "id": "minecraft:ice"
+  }
+}

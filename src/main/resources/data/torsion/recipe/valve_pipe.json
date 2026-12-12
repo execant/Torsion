@@ -1,0 +1,17 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "#c:ingots/steel",
+    "G": "#c:glass_blocks",
+    "B": "minecraft:redstone_block"
+  },
+  "pattern": [
+    "SGS",
+    "BGB",
+    "SGS"
+  ],
+  "result": {
+    "id": "torsion:valve_pipe",
+    "count": 4
+  }
+}

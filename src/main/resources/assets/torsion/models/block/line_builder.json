@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "torsion:block/line_builder_side",
+    "north": "torsion:block/line_builder_front",
+    "south": "torsion:block/line_builder_back",
+    "east": "torsion:block/line_builder_side",
+    "west": "torsion:block/line_builder_side",
+    "up": "torsion:block/line_builder_side",
+    "down": "torsion:block/line_builder_side"
+  }
+}

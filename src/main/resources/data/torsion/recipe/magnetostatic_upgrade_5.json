@@ -1,0 +1,18 @@
+{
+  "type": "torsion:forging",
+  "key": {
+    "S": "#c:ingots/steel",
+    "E": "torsion:spring_tungsten_ingot",
+    "R": "torsion:bedrock_gear"
+  },
+  "pattern": [
+    "SES",
+    "ERE",
+    "SES"
+  ],
+  "result": {
+    "id": "torsion:magnetostatic_upgrade_5"
+  },
+  "temperature": 1800,
+  "interval": 8
+}

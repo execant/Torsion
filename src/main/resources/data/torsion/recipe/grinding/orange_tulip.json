@@ -1,0 +1,8 @@
+{
+  "type": "torsion:grinding",
+  "input": "minecraft:orange_tulip",
+  "result": {
+    "id": "minecraft:orange_dye",
+    "count": 6
+  }
+}

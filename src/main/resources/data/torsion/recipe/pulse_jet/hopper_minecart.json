@@ -1,0 +1,9 @@
+{
+  "type": "torsion:pulse_jet",
+  "input": "minecraft:hopper_minecart",
+  "result": {
+    "id": "minecraft:iron_ingot",
+    "count": 10
+  },
+  "temperature": 769
+}

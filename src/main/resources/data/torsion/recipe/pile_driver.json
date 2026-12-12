@@ -1,0 +1,18 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "P": "torsion:base_panel",
+    "G": "torsion:steel_gear_unit_8",
+    "g": "torsion:steel_shaft",
+    "F": "torsion:tungsten_flywheel_core",
+    "D": "torsion:drill_bit"
+  },
+  "pattern": [
+    "PGP",
+    "gFg",
+    "PDP"
+  ],
+  "result": {
+    "id": "torsion:pile_driver"
+  }
+}

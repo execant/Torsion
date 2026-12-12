@@ -1,0 +1,8 @@
+{
+  "type": "torsion:grinding",
+  "input": "minecraft:bowl",
+  "result": {
+    "id": "torsion:sawdust",
+    "count": 12
+  }
+}

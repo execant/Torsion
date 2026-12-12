@@ -1,0 +1,8 @@
+{
+  "type": "torsion:grinding",
+  "input": "minecraft:sugar_cane",
+  "result": {
+    "id": "minecraft:sugar",
+    "count": 3
+  }
+}

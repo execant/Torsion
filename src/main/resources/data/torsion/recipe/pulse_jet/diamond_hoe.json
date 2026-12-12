@@ -1,0 +1,9 @@
+{
+  "type": "torsion:pulse_jet",
+  "input": "minecraft:diamond_hoe",
+  "result": {
+    "id": "minecraft:diamond",
+    "count": 2
+  },
+  "temperature": 850
+}

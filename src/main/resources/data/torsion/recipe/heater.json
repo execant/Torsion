@@ -1,0 +1,18 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "#c:ingots/steel",
+    "B": "minecraft:iron_bars",
+    "P": "torsion:base_panel",
+    "T": "torsion:tungsten_ingot",
+    "c": "torsion:combustor"
+  },
+  "pattern": [
+    "SBS",
+    "PTP",
+    "ScS"
+  ],
+  "result": {
+    "id": "torsion:heater"
+  }
+}

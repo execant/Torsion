@@ -1,0 +1,53 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "torsion:block/reservoir_floor"
+      }
+    },
+    {
+      "when": {
+        "north": "false"
+      },
+      "apply": {
+        "model": "torsion:block/reservoir_wall",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "east": "false"
+      },
+      "apply": {
+        "model": "torsion:block/reservoir_wall",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "false"
+      },
+      "apply": {
+        "model": "torsion:block/reservoir_wall",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "false"
+      },
+      "apply": {
+        "model": "torsion:block/reservoir_wall",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "covered": "true"
+      },
+      "apply": {
+        "model": "torsion:block/reservoir_lid"
+      }
+    }
+  ]
+}

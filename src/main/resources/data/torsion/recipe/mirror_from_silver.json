@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "G": "minecraft:glass",
+    "I": "#c:ingots/silver"
+  },
+  "pattern": [
+    "GGG",
+    "III"
+  ],
+  "result": {
+    "id": "torsion:mirror"
+  }
+}

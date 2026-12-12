@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "P": "torsion:base_panel",
+    "S": "torsion:spring_steel_ingot"
+  },
+  "pattern": [
+    "PPP",
+    "PPP",
+    "SSS"
+  ],
+  "result": {
+    "id": "torsion:paddle_plate"
+  }
+}

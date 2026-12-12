@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "s": "#c:ingots/steel",
+    "d": "minecraft:dispenser",
+    "g": "torsion:steel_gear",
+    "c": "minecraft:chest"
+  },
+  "pattern": [
+    " d ",
+    "gcg",
+    "sss"
+  ],
+  "result": {
+    "id": "torsion:gravel_gun"
+  }
+}

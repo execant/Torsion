@@ -1,0 +1,8 @@
+{
+  "type": "torsion:grinding",
+  "input": "minecraft:ice",
+  "result": {
+    "id": "minecraft:snowball",
+    "count": 4
+  }
+}

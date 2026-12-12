@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "torsion:block/pipe_pump"
+    },
+    "facing=east": {
+      "model": "torsion:block/pipe_pump",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "torsion:block/pipe_pump",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "torsion:block/pipe_pump",
+      "y": 270
+    },
+    "facing=up": {
+      "model": "torsion:block/pipe_pump",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "torsion:block/pipe_pump",
+      "x": 90
+    }
+  }
+}

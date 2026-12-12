@@ -1,0 +1,16 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "W": "torsion:bedrock_alloy_ingot",
+    "G": "torsion:blast_glass"
+  },
+  "pattern": [
+    "WGW",
+    "WGW",
+    "WGW"
+  ],
+  "result": {
+    "id": "torsion:bedrock_pipe",
+    "count": 16
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "torsion:alloying",
+  "main": "torsion:scrap",
+  "count": 9,
+  "exact": true,
+  "temperature": 600,
+  "results": [
+    {
+      "id": "torsion:steel_ingot"
+    }
+  ]
+}

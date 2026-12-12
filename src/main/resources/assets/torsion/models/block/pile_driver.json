@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "torsion:block/pile_driver_side",
+    "north": "torsion:block/pile_driver_end",
+    "south": "torsion:block/pile_driver_end",
+    "east": "torsion:block/pile_driver_side",
+    "west": "torsion:block/pile_driver_side",
+    "up": "torsion:block/pile_driver_top",
+    "down": "torsion:block/pile_driver_bottom"
+  }
+}

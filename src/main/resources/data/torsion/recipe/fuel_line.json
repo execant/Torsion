@@ -1,0 +1,16 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "W": "minecraft:obsidian",
+    "G": "#c:glass_blocks"
+  },
+  "pattern": [
+    "WGW",
+    "WGW",
+    "WGW"
+  ],
+  "result": {
+    "id": "torsion:fuel_line",
+    "count": 16
+  }
+}

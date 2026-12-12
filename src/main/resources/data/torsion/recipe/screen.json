@@ -1,0 +1,17 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "s": "#c:ingots/steel",
+    "m": "torsion:lcd_screen",
+    "c": "torsion:circuit_board",
+    "p": "torsion:base_panel"
+  },
+  "pattern": [
+    "sss",
+    "mcs",
+    "ppp"
+  ],
+  "result": {
+    "id": "torsion:screen"
+  }
+}

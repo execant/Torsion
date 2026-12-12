@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "S": "#c:ingots/steel",
+    "C": "torsion:circuit_board",
+    "G": "minecraft:glass_pane"
+  },
+  "pattern": [
+    "SGS",
+    "SCS"
+  ],
+  "result": {
+    "id": "torsion:lcd_screen"
+  }
+}

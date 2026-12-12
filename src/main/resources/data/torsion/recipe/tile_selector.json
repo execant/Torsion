@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "s": "#c:ingots/steel",
+    "l": "minecraft:lapis_lazuli",
+    "r": "minecraft:redstone",
+    "e": "minecraft:ender_pearl"
+  },
+  "pattern": [
+    " l ",
+    "srs",
+    "ses"
+  ],
+  "result": {
+    "id": "torsion:tile_selector"
+  }
+}

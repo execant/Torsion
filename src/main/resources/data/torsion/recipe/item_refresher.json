@@ -1,0 +1,16 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "#c:ingots/steel",
+    "l": "minecraft:lapis_lazuli",
+    "p": "minecraft:ender_pearl"
+  },
+  "pattern": [
+    "SlS",
+    "lpl",
+    "SlS"
+  ],
+  "result": {
+    "id": "torsion:item_refresher"
+  }
+}

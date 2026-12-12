@@ -1,0 +1,18 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "minecraft:gold_ingot",
+    "G": "torsion:gold_coil",
+    "s": "torsion:steel_rod",
+    "P": "torsion:base_panel",
+    "R": "minecraft:redstone"
+  },
+  "pattern": [
+    "SSS",
+    "SGs",
+    "PRP"
+  ],
+  "result": {
+    "id": "torsion:ac_engine"
+  }
+}

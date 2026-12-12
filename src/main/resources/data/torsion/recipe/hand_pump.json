@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "s": "#c:ingots/steel",
+    "P": "torsion:pipe",
+    "I": "torsion:impeller",
+    "R": "torsion:reservoir"
+  },
+  "pattern": [
+    " sP",
+    "sIs",
+    "sRs"
+  ],
+  "result": {
+    "id": "torsion:hand_pump"
+  }
+}

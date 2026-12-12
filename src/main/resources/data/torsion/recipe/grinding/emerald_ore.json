@@ -1,0 +1,8 @@
+{
+  "type": "torsion:grinding",
+  "input": "#c:ores/emerald",
+  "result": {
+    "id": "torsion:emerald_ore_flakes",
+    "count": 3
+  }
+}

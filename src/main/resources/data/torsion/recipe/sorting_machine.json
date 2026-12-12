@@ -1,0 +1,17 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "#c:ingots/steel",
+    "H": "minecraft:hopper",
+    "C": "torsion:circuit_board",
+    "P": "torsion:base_panel"
+  },
+  "pattern": [
+    "SHS",
+    " C ",
+    "P P"
+  ],
+  "result": {
+    "id": "torsion:sorting_machine"
+  }
+}

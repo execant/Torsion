@@ -1,0 +1,10 @@
+{
+  "type": "torsion:alloying",
+  "main": "minecraft:coal",
+  "temperature": 400,
+  "results": [
+    {
+      "id": "torsion:coke"
+    }
+  ]
+}

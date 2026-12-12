@@ -1,0 +1,9 @@
+{
+  "type": "torsion:pulse_jet",
+  "input": "torsion:steel_leggings",
+  "result": {
+    "id": "torsion:steel_ingot",
+    "count": 7
+  },
+  "temperature": 685
+}

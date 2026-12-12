@@ -1,0 +1,19 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "#c:ingots/steel",
+    "D": "minecraft:dispenser",
+    "P": "torsion:base_panel",
+    "C": "torsion:circuit_board",
+    "I": "torsion:impeller"
+  },
+  "pattern": [
+    "SDS",
+    "PCP",
+    "SIS"
+  ],
+  "result": {
+    "id": "torsion:particle_emitter",
+    "count": 4
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north,lit=false": {
+      "model": "torsion:block/foundry"
+    },
+    "facing=north,lit=true": {
+      "model": "torsion:block/foundry_on"
+    },
+    "facing=east,lit=false": {
+      "model": "torsion:block/foundry",
+      "y": 90
+    },
+    "facing=east,lit=true": {
+      "model": "torsion:block/foundry_on",
+      "y": 90
+    },
+    "facing=south,lit=false": {
+      "model": "torsion:block/foundry",
+      "y": 180
+    },
+    "facing=south,lit=true": {
+      "model": "torsion:block/foundry_on",
+      "y": 180
+    },
+    "facing=west,lit=false": {
+      "model": "torsion:block/foundry",
+      "y": 270
+    },
+    "facing=west,lit=true": {
+      "model": "torsion:block/foundry_on",
+      "y": 270
+    }
+  }
+}

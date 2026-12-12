@@ -1,0 +1,17 @@
+{
+  "type": "torsion:forging",
+  "key": {
+    "B": "torsion:bedrock_alloy_ingot",
+    "S": "torsion:steel_rod"
+  },
+  "pattern": [
+    "B",
+    "S",
+    "S"
+  ],
+  "result": {
+    "id": "torsion:bedrock_shovel"
+  },
+  "temperature": 1000,
+  "interval": 4
+}

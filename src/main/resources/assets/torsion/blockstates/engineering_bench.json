@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "torsion:block/engineering_bench"
+    },
+    "facing=east": {
+      "model": "torsion:block/engineering_bench",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "torsion:block/engineering_bench",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "torsion:block/engineering_bench",
+      "y": 270
+    }
+  }
+}

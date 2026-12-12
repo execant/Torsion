@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "torsion:block/crystallizer"
+    },
+    "facing=east": {
+      "model": "torsion:block/crystallizer",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "torsion:block/crystallizer",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "torsion:block/crystallizer",
+      "y": 270
+    }
+  }
+}

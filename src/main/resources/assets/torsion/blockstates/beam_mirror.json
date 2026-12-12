@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "torsion:block/beam_mirror"
+    },
+    "facing=east": {
+      "model": "torsion:block/beam_mirror",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "torsion:block/beam_mirror",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "torsion:block/beam_mirror",
+      "y": 270
+    }
+  }
+}

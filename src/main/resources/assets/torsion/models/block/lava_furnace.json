@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "torsion:block/lava_furnace_side",
+    "top": "torsion:block/lava_furnace_top",
+    "bottom": "torsion:block/lava_furnace_bottom"
+  }
+}

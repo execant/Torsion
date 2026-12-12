@@ -1,0 +1,18 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "torsion:steel_shaft",
+    "E": "minecraft:ender_pearl",
+    "M": "torsion:machine_mount",
+    "s": "torsion:lcd_screen"
+  },
+  "pattern": [
+    " S ",
+    " E ",
+    " Ms"
+  ],
+  "result": {
+    "id": "torsion:dynamometer",
+    "count": 2
+  }
+}

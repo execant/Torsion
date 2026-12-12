@@ -1,0 +1,164 @@
+{
+  "values": {
+    "minecraft:creeper": {
+      "attract": "minecraft:tnt",
+      "repel": "minecraft:obsidian"
+    },
+    "minecraft:enderman": {
+      "attract": "minecraft:grass_block",
+      "repel": "minecraft:soul_sand"
+    },
+    "minecraft:zombie": {
+      "attract": "minecraft:golden_apple",
+      "repel": {
+        "neoforge:ingredient_type": "neoforge:components",
+        "items": "minecraft:potion",
+        "components": {
+          "minecraft:potion_contents": {
+            "potion": "minecraft:healing"
+          }
+        }
+      }
+    },
+    "minecraft:husk": {
+      "attract": "minecraft:golden_apple",
+      "repel": {
+        "neoforge:ingredient_type": "neoforge:components",
+        "items": "minecraft:potion",
+        "components": {
+          "minecraft:potion_contents": {
+            "potion": "minecraft:healing"
+          }
+        }
+      }
+    },
+    "minecraft:drowned": {
+      "attract": "minecraft:golden_apple",
+      "repel": {
+        "neoforge:ingredient_type": "neoforge:components",
+        "items": "minecraft:potion",
+        "components": {
+          "minecraft:potion_contents": {
+            "potion": "minecraft:healing"
+          }
+        }
+      }
+    },
+    "minecraft:zombie_villager": {
+      "attract": "minecraft:golden_apple",
+      "repel": {
+        "neoforge:ingredient_type": "neoforge:components",
+        "items": "minecraft:potion",
+        "components": {
+          "minecraft:potion_contents": {
+            "potion": "minecraft:healing"
+          }
+        }
+      }
+    },
+    "minecraft:skeleton": {
+      "attract": "minecraft:saddle",
+      "repel": "minecraft:glowstone"
+    },
+    "minecraft:stray": {
+      "attract": "minecraft:saddle",
+      "repel": "minecraft:glowstone"
+    },
+    "minecraft:wither_skeleton": {
+      "attract": "minecraft:saddle",
+      "repel": "minecraft:glowstone"
+    },
+    "minecraft:bogged": {
+      "attract": "minecraft:saddle",
+      "repel": "minecraft:glowstone"
+    },
+    "minecraft:spider": {
+      "attract": "minecraft:cocoa_beans",
+      "repel": "minecraft:oak_fence"
+    },
+    "minecraft:cave_spider": {
+      "attract": "minecraft:cocoa_beans",
+      "repel": "minecraft:oak_fence"
+    },
+    "minecraft:slime": {
+      "attract": "minecraft:diamond",
+      "repel": "minecraft:ice"
+    },
+    "minecraft:blaze": {
+      "attract": "minecraft:fire_charge",
+      "repel": "minecraft:water_bucket"
+    },
+    "minecraft:zombified_piglin": {
+      "attract": "minecraft:apple",
+      "repel": "minecraft:blaze_rod"
+    },
+    "minecraft:magma_cube": {
+      "attract": "minecraft:blaze_powder",
+      "repel": "minecraft:snowball"
+    },
+    "minecraft:ghast": {
+      "attract": "minecraft:glowstone_dust",
+      "repel": "minecraft:bow"
+    },
+    "minecraft:silverfish": {
+      "attract": "minecraft:stone_bricks",
+      "repel": "minecraft:wooden_pickaxe"
+    },
+    "minecraft:villager": {
+      "attract": "minecraft:emerald",
+      "repel": "minecraft:cactus"
+    },
+    "minecraft:iron_golem": {
+      "attract": "minecraft:red_wool",
+      "repel": "minecraft:lava_bucket"
+    },
+    "minecraft:witch": {
+      "attract": "minecraft:nether_wart",
+      "repel": "minecraft:ender_pearl"
+    },
+    "minecraft:snow_golem": {
+      "attract": "minecraft:carrot",
+      "repel": "minecraft:torch"
+    },
+    "minecraft:bat": {
+      "attract": "minecraft:melon_slice",
+      "repel": "minecraft:note_block"
+    },
+    "minecraft:cow": {
+      "attract": "minecraft:wheat",
+      "repel": "minecraft:stick"
+    },
+    "minecraft:mooshroom": {
+      "attract": "minecraft:wheat",
+      "repel": "minecraft:stick"
+    },
+    "minecraft:sheep": {
+      "attract": "minecraft:wheat",
+      "repel": "minecraft:stick"
+    },
+    "minecraft:pig": {
+      "attract": "minecraft:carrot",
+      "repel": "minecraft:stick"
+    },
+    "minecraft:chicken": {
+      "attract": "minecraft:wheat_seeds",
+      "repel": "minecraft:stick"
+    },
+    "minecraft:ocelot": {
+      "attract": "minecraft:cod",
+      "repel": "minecraft:stick"
+    },
+    "minecraft:wolf": {
+      "attract": "minecraft:porkchop",
+      "repel": "minecraft:gravel"
+    },
+    "minecraft:squid": {
+      "attract": "minecraft:gold_ingot",
+      "repel": "minecraft:lily_pad"
+    },
+    "minecraft:glow_squid": {
+      "attract": "minecraft:gold_ingot",
+      "repel": "minecraft:lily_pad"
+    }
+  }
+}

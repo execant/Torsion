@@ -1,0 +1,21 @@
+{
+  "type": "torsion:forging",
+  "key": {
+    "B": "torsion:bedrock_alloy_ingot"
+  },
+  "pattern": [
+    "B B",
+    "BBB",
+    "BBB"
+  ],
+  "result": {
+    "id": "torsion:bedrock_chestplate",
+    "components": {
+      "minecraft:enchantments": {
+        "minecraft:blast_protection": 4
+      }
+    }
+  },
+  "temperature": 1200,
+  "interval": 4
+}

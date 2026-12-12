@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "G": "torsion:wood_gear_unit_4",
+    "B": "minecraft:stick"
+  },
+  "pattern": [
+    " GB",
+    "BG "
+  ],
+  "result": {
+    "id": "torsion:wood_gear_unit_16"
+  }
+}

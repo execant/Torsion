@@ -1,0 +1,18 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "s": "minecraft:nether_star",
+    "S": "torsion:bedrock_shaft",
+    "B": "#c:ingots/steel",
+    "P": "torsion:base_panel",
+    "G": "torsion:bedrock_gear_unit_16"
+  },
+  "pattern": [
+    "sSs",
+    "BSB",
+    "PGP"
+  ],
+  "result": {
+    "id": "torsion:chunk_loader"
+  }
+}

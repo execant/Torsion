@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "torsion:block/landmine_side",
+    "top": "torsion:block/landmine_top",
+    "bottom": "torsion:block/landmine_bottom"
+  }
+}

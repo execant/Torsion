@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "G": "torsion:stone_gear",
+    "B": "torsion:stone_rod"
+  },
+  "pattern": [
+    " GB",
+    "BG "
+  ],
+  "result": {
+    "id": "torsion:stone_gear_unit_2"
+  }
+}

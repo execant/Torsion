@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "torsion:block/heat_ray"
+    },
+    "facing=east": {
+      "model": "torsion:block/heat_ray",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "torsion:block/heat_ray",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "torsion:block/heat_ray",
+      "y": 270
+    },
+    "facing=up": {
+      "model": "torsion:block/heat_ray",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "torsion:block/heat_ray",
+      "x": 90
+    }
+  }
+}

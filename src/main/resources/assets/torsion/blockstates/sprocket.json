@@ -1,0 +1,50 @@
+{
+  "variants": {
+    "driven=false,facing=north": {
+      "model": "torsion:block/pulley_mount"
+    },
+    "driven=true,facing=north": {
+      "model": "torsion:block/pulley_mount_driven"
+    },
+    "driven=false,facing=east": {
+      "model": "torsion:block/pulley_mount",
+      "y": 90
+    },
+    "driven=true,facing=east": {
+      "model": "torsion:block/pulley_mount_driven",
+      "y": 90
+    },
+    "driven=false,facing=south": {
+      "model": "torsion:block/pulley_mount",
+      "y": 180
+    },
+    "driven=true,facing=south": {
+      "model": "torsion:block/pulley_mount_driven",
+      "y": 180
+    },
+    "driven=false,facing=west": {
+      "model": "torsion:block/pulley_mount",
+      "y": 270
+    },
+    "driven=true,facing=west": {
+      "model": "torsion:block/pulley_mount_driven",
+      "y": 270
+    },
+    "driven=false,facing=up": {
+      "model": "torsion:block/pulley_mount",
+      "x": 270
+    },
+    "driven=true,facing=up": {
+      "model": "torsion:block/pulley_mount_driven",
+      "x": 270
+    },
+    "driven=false,facing=down": {
+      "model": "torsion:block/pulley_mount",
+      "x": 90
+    },
+    "driven=true,facing=down": {
+      "model": "torsion:block/pulley_mount_driven",
+      "x": 90
+    }
+  }
+}

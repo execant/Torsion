@@ -1,0 +1,15 @@
+{
+  "type": "torsion:recycling",
+  "ingredients": [
+    "torsion:ball_bearing",
+    "torsion:ball_bearing",
+    "torsion:ball_bearing",
+    "torsion:ball_bearing",
+    "torsion:ball_bearing",
+    "torsion:ball_bearing",
+    "torsion:ball_bearing",
+    "torsion:ball_bearing",
+    "torsion:ball_bearing"
+  ],
+  "scrap": 4
+}

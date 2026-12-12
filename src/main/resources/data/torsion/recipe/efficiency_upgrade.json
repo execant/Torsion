@@ -1,0 +1,21 @@
+{
+  "type": "torsion:forging",
+  "key": {
+    "I": "torsion:red_gold_ingot",
+    "G": "torsion:alternator",
+    "F": "torsion:bedrock_alloy_ingot",
+    "T": "torsion:tungsten_ingot",
+    "B": "torsion:paddle_plate",
+    "P": "torsion:power_module"
+  },
+  "pattern": [
+    "IGI",
+    "FTF",
+    "BPB"
+  ],
+  "result": {
+    "id": "torsion:efficiency_upgrade"
+  },
+  "temperature": 1980,
+  "interval": 32
+}

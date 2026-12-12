@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "torsion:block/drop_processor_front",
+    "side": "torsion:block/drop_processor_side",
+    "top": "torsion:block/drop_processor_top"
+  }
+}

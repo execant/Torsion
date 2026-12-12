@@ -1,0 +1,18 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "L": "minecraft:lapis_lazuli",
+    "R": "torsion:radar_unit",
+    "O": "minecraft:obsidian",
+    "G": "minecraft:gold_ingot",
+    "P": "torsion:base_panel"
+  },
+  "pattern": [
+    "LRL",
+    "OGO",
+    "OPO"
+  ],
+  "result": {
+    "id": "torsion:player_detector"
+  }
+}

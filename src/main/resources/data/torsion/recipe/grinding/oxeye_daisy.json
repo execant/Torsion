@@ -1,0 +1,8 @@
+{
+  "type": "torsion:grinding",
+  "input": "minecraft:oxeye_daisy",
+  "result": {
+    "id": "minecraft:light_gray_dye",
+    "count": 6
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "B": "torsion:base_panel",
+    "E": "minecraft:ender_eye",
+    "D": "minecraft:dispenser",
+    "R": "minecraft:redstone"
+  },
+  "pattern": [
+    "BEB",
+    "BDB",
+    "BRB"
+  ],
+  "result": {
+    "id": "torsion:firework_machine"
+  }
+}

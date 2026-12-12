@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "s": "#c:ingots/steel"
+  },
+  "pattern": [
+    "ss ",
+    "s  "
+  ],
+  "result": {
+    "id": "torsion:railgun_round_0",
+    "count": 3
+  }
+}

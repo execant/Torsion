@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "torsion:block/woodcutter"
+    },
+    "facing=east": {
+      "model": "torsion:block/woodcutter",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "torsion:block/woodcutter",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "torsion:block/woodcutter",
+      "y": 270
+    }
+  }
+}

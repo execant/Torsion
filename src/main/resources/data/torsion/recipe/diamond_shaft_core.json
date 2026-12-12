@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "S": "minecraft:diamond",
+    "s": "torsion:diamond_rod"
+  },
+  "pattern": [
+    "  s",
+    " S ",
+    "s  "
+  ],
+  "result": {
+    "id": "torsion:diamond_shaft_core"
+  }
+}

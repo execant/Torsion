@@ -1,0 +1,16 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "p": "torsion:base_panel",
+    "s": "torsion:sonar_unit",
+    "t": "torsion:turbine"
+  },
+  "pattern": [
+    "psp",
+    "sts",
+    "psp"
+  ],
+  "result": {
+    "id": "torsion:sonic_weapon"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "#c:ingots/steel",
+    "l": "torsion:lcd_screen",
+    "i": "torsion:impeller",
+    "c": "torsion:circuit_board",
+    "P": "torsion:base_panel"
+  },
+  "pattern": [
+    "SlS",
+    "ici",
+    "PiP"
+  ],
+  "result": {
+    "id": "torsion:terraformer"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "S": "#c:ingots/steel",
+    "E": "torsion:red_gold_ingot",
+    "R": "torsion:tungsten_ingot",
+    "c": "torsion:circuit_board"
+  },
+  "pattern": [
+    "SES",
+    "ERE",
+    "ScS"
+  ],
+  "result": {
+    "id": "torsion:magnetostatic_upgrade_3"
+  }
+}

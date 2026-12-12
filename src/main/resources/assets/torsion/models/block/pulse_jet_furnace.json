@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "torsion:block/pulse_jet_furnace_side",
+    "top": "torsion:block/pulse_jet_furnace_top",
+    "bottom": "torsion:block/pulse_jet_furnace_bottom"
+  }
+}

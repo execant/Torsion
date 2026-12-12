@@ -1,0 +1,9 @@
+{
+  "type": "torsion:pulse_jet",
+  "input": "torsion:steel_chestplate",
+  "result": {
+    "id": "torsion:steel_ingot",
+    "count": 8
+  },
+  "temperature": 685
+}

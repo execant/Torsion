@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "torsion:block/microturbine"
+    },
+    "facing=east": {
+      "model": "torsion:block/microturbine",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "torsion:block/microturbine",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "torsion:block/microturbine",
+      "y": 270
+    }
+  }
+}

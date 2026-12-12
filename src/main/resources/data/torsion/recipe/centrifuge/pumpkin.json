@@ -1,0 +1,13 @@
+{
+  "type": "torsion:centrifuge",
+  "input": "minecraft:pumpkin",
+  "outputs": [
+    {
+      "result": {
+        "id": "minecraft:pumpkin_seeds",
+        "count": 12
+      },
+      "chance": 100
+    }
+  ]
+}

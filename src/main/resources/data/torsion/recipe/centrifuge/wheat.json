@@ -1,0 +1,13 @@
+{
+  "type": "torsion:centrifuge",
+  "input": "minecraft:wheat",
+  "outputs": [
+    {
+      "result": {
+        "id": "minecraft:wheat_seeds",
+        "count": 4
+      },
+      "chance": 100
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "torsion:grinding",
+  "input": "minecraft:netherrack",
+  "result": {
+    "id": "torsion:netherrack_dust"
+  }
+}

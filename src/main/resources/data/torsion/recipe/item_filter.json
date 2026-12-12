@@ -1,0 +1,18 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "s": "#c:ingots/steel",
+    "L": "torsion:lcd_screen",
+    "C": "torsion:circuit_board",
+    "R": "minecraft:redstone",
+    "P": "torsion:base_panel"
+  },
+  "pattern": [
+    "sLs",
+    "CCC",
+    "PRP"
+  ],
+  "result": {
+    "id": "torsion:item_filter"
+  }
+}

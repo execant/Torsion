@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "S": "#c:ingots/steel",
+    "C": "torsion:steel_gear"
+  },
+  "pattern": [
+    "S S",
+    " C ",
+    "S S"
+  ],
+  "result": {
+    "id": "torsion:saw_blade"
+  }
+}

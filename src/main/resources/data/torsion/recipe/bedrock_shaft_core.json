@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "S": "torsion:bedrock_alloy_ingot",
+    "s": "torsion:bedrock_rod"
+  },
+  "pattern": [
+    "  s",
+    " S ",
+    "s  "
+  ],
+  "result": {
+    "id": "torsion:bedrock_shaft_core"
+  }
+}

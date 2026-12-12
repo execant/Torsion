@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:gunpowder",
+    "minecraft:redstone",
+    "torsion:salt",
+    "torsion:coal_dust"
+  ],
+  "result": {
+    "id": "torsion:ammonium_nitrate",
+    "count": 4
+  }
+}

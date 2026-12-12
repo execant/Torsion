@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "torsion:block/gpr"
+    },
+    "axis=z": {
+      "model": "torsion:block/gpr",
+      "y": 90
+    }
+  }
+}

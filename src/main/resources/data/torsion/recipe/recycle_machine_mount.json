@@ -1,0 +1,7 @@
+{
+  "type": "torsion:recycling",
+  "ingredients": [
+    "torsion:machine_mount"
+  ],
+  "scrap": 9
+}

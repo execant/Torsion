@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "s": "#c:ingots/steel",
+    "c": "torsion:sonar_unit",
+    "n": "torsion:diffuser"
+  },
+  "pattern": [
+    " n ",
+    "scs",
+    " s "
+  ],
+  "result": {
+    "id": "torsion:stun_gun"
+  }
+}

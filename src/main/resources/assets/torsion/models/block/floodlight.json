@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "north": "torsion:block/floodlight_front",
+    "south": "torsion:block/floodlight_back",
+    "east": "torsion:block/floodlight_side",
+    "west": "torsion:block/floodlight_side",
+    "up": "torsion:block/floodlight_side",
+    "down": "torsion:block/floodlight_side",
+    "particle": "torsion:block/floodlight_side"
+  }
+}

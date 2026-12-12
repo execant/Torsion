@@ -1,0 +1,18 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "P": "torsion:base_panel",
+    "C": "torsion:circuit_board",
+    "O": "minecraft:obsidian",
+    "G": "minecraft:gold_ingot",
+    "g": "minecraft:glowstone"
+  },
+  "pattern": [
+    "PCP",
+    "OGO",
+    "g g"
+  ],
+  "result": {
+    "id": "torsion:spawner_controller"
+  }
+}

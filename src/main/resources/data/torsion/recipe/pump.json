@@ -1,0 +1,18 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "#c:ingots/steel",
+    "G": "minecraft:glass_pane",
+    "p": "torsion:pipe",
+    "I": "torsion:impeller",
+    "P": "torsion:base_panel"
+  },
+  "pattern": [
+    "SGS",
+    "pIp",
+    "PpP"
+  ],
+  "result": {
+    "id": "torsion:pump"
+  }
+}

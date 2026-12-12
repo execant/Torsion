@@ -1,0 +1,16 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "P": "torsion:base_panel",
+    "F": "minecraft:furnace",
+    "R": "torsion:reservoir"
+  },
+  "pattern": [
+    "PFP",
+    "FRF",
+    "PRP"
+  ],
+  "result": {
+    "id": "torsion:lava_furnace"
+  }
+}

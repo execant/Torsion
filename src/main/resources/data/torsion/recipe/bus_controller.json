@@ -1,0 +1,16 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "#c:ingots/steel",
+    "M": "torsion:steel_bearing",
+    "C": "torsion:circuit_board"
+  },
+  "pattern": [
+    "SMS",
+    "MCM",
+    "SMS"
+  ],
+  "result": {
+    "id": "torsion:bus_controller"
+  }
+}

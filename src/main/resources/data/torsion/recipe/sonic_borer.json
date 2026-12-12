@@ -1,0 +1,18 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "#c:ingots/steel",
+    "I": "minecraft:iron_bars",
+    "c": "torsion:compressor",
+    "p": "torsion:pipe",
+    "B": "torsion:base_panel"
+  },
+  "pattern": [
+    "SS ",
+    "Icp",
+    "BBB"
+  ],
+  "result": {
+    "id": "torsion:sonic_borer"
+  }
+}

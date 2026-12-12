@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "torsion:block/bedrock_spring_accumulator"
+    },
+    "facing=east": {
+      "model": "torsion:block/bedrock_spring_accumulator",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "torsion:block/bedrock_spring_accumulator",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "torsion:block/bedrock_spring_accumulator",
+      "y": 270
+    }
+  }
+}

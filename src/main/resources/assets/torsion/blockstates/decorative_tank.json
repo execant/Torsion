@@ -1,0 +1,260 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "clear": "false"
+      },
+      "apply": {
+        "model": "torsion:block/decorative_tank_glass"
+      }
+    },
+    {
+      "when": {
+        "clear": "true"
+      },
+      "apply": {
+        "model": "torsion:block/decorative_tank_clear_glass"
+      }
+    },
+    {
+      "when": {
+        "north": "false",
+        "west": "false",
+        "resistant": "false"
+      },
+      "apply": {
+        "model": "torsion:block/decorative_tank_edge_north_west"
+      }
+    },
+    {
+      "when": {
+        "north": "false",
+        "east": "false",
+        "resistant": "false"
+      },
+      "apply": {
+        "model": "torsion:block/decorative_tank_edge_north_east"
+      }
+    },
+    {
+      "when": {
+        "north": "false",
+        "up": "false",
+        "resistant": "false"
+      },
+      "apply": {
+        "model": "torsion:block/decorative_tank_edge_north_up"
+      }
+    },
+    {
+      "when": {
+        "north": "false",
+        "down": "false",
+        "resistant": "false"
+      },
+      "apply": {
+        "model": "torsion:block/decorative_tank_edge_north_down"
+      }
+    },
+    {
+      "when": {
+        "south": "false",
+        "west": "false",
+        "resistant": "false"
+      },
+      "apply": {
+        "model": "torsion:block/decorative_tank_edge_south_west"
+      }
+    },
+    {
+      "when": {
+        "south": "false",
+        "east": "false",
+        "resistant": "false"
+      },
+      "apply": {
+        "model": "torsion:block/decorative_tank_edge_south_east"
+      }
+    },
+    {
+      "when": {
+        "south": "false",
+        "up": "false",
+        "resistant": "false"
+      },
+      "apply": {
+        "model": "torsion:block/decorative_tank_edge_south_up"
+      }
+    },
+    {
+      "when": {
+        "south": "false",
+        "down": "false",
+        "resistant": "false"
+      },
+      "apply": {
+        "model": "torsion:block/decorative_tank_edge_south_down"
+      }
+    },
+    {
+      "when": {
+        "west": "false",
+        "up": "false",
+        "resistant": "false"
+      },
+      "apply": {
+        "model": "torsion:block/decorative_tank_edge_west_up"
+      }
+    },
+    {
+      "when": {
+        "west": "false",
+        "down": "false",
+        "resistant": "false"
+      },
+      "apply": {
+        "model": "torsion:block/decorative_tank_edge_west_down"
+      }
+    },
+    {
+      "when": {
+        "east": "false",
+        "up": "false",
+        "resistant": "false"
+      },
+      "apply": {
+        "model": "torsion:block/decorative_tank_edge_east_up"
+      }
+    },
+    {
+      "when": {
+        "east": "false",
+        "down": "false",
+        "resistant": "false"
+      },
+      "apply": {
+        "model": "torsion:block/decorative_tank_edge_east_down"
+      }
+    },
+    {
+      "when": {
+        "north": "false",
+        "west": "false",
+        "resistant": "true"
+      },
+      "apply": {
+        "model": "torsion:block/decorative_tank_edge_north_west_resistant"
+      }
+    },
+    {
+      "when": {
+        "north": "false",
+        "east": "false",
+        "resistant": "true"
+      },
+      "apply": {
+        "model": "torsion:block/decorative_tank_edge_north_east_resistant"
+      }
+    },
+    {
+      "when": {
+        "north": "false",
+        "up": "false",
+        "resistant": "true"
+      },
+      "apply": {
+        "model": "torsion:block/decorative_tank_edge_north_up_resistant"
+      }
+    },
+    {
+      "when": {
+        "north": "false",
+        "down": "false",
+        "resistant": "true"
+      },
+      "apply": {
+        "model": "torsion:block/decorative_tank_edge_north_down_resistant"
+      }
+    },
+    {
+      "when": {
+        "south": "false",
+        "west": "false",
+        "resistant": "true"
+      },
+      "apply": {
+        "model": "torsion:block/decorative_tank_edge_south_west_resistant"
+      }
+    },
+    {
+      "when": {
+        "south": "false",
+        "east": "false",
+        "resistant": "true"
+      },
+      "apply": {
+        "model": "torsion:block/decorative_tank_edge_south_east_resistant"
+      }
+    },
+    {
+      "when": {
+        "south": "false",
+        "up": "false",
+        "resistant": "true"
+      },
+      "apply": {
+        "model": "torsion:block/decorative_tank_edge_south_up_resistant"
+      }
+    },
+    {
+      "when": {
+        "south": "false",
+        "down": "false",
+        "resistant": "true"
+      },
+      "apply": {
+        "model": "torsion:block/decorative_tank_edge_south_down_resistant"
+      }
+    },
+    {
+      "when": {
+        "west": "false",
+        "up": "false",
+        "resistant": "true"
+      },
+      "apply": {
+        "model": "torsion:block/decorative_tank_edge_west_up_resistant"
+      }
+    },
+    {
+      "when": {
+        "west": "false",
+        "down": "false",
+        "resistant": "true"
+      },
+      "apply": {
+        "model": "torsion:block/decorative_tank_edge_west_down_resistant"
+      }
+    },
+    {
+      "when": {
+        "east": "false",
+        "up": "false",
+        "resistant": "true"
+      },
+      "apply": {
+        "model": "torsion:block/decorative_tank_edge_east_up_resistant"
+      }
+    },
+    {
+      "when": {
+        "east": "false",
+        "down": "false",
+        "resistant": "true"
+      },
+      "apply": {
+        "model": "torsion:block/decorative_tank_edge_east_down_resistant"
+      }
+    }
+  ]
+}

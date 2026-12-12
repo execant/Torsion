@@ -1,0 +1,18 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "#c:ingots/steel",
+    "C": "torsion:reservoir",
+    "P": "torsion:base_panel",
+    "G": "torsion:steel_gear",
+    "R": "torsion:steel_rod"
+  },
+  "pattern": [
+    "SCS",
+    "PGP",
+    "SRS"
+  ],
+  "result": {
+    "id": "torsion:rock_melter"
+  }
+}

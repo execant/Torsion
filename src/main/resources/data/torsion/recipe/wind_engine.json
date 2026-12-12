@@ -1,0 +1,16 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "torsion:propeller_blade",
+    "H": "torsion:rotor_hub"
+  },
+  "pattern": [
+    "SSS",
+    "SHS",
+    "SSS"
+  ],
+  "result": {
+    "id": "torsion:wind_engine",
+    "count": 2
+  }
+}

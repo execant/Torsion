@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "torsion:block/railgun"
+    },
+    "hanging=true": {
+      "model": "torsion:block/railgun",
+      "x": 180
+    }
+  }
+}

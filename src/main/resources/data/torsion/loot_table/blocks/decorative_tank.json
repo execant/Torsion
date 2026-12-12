@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "torsion:decorative_tank",
+          "functions": [
+            {
+              "function": "minecraft:copy_components",
+              "source": "block_entity",
+              "include": [
+                "torsion:stored_fluid"
+              ]
+            },
+            {
+              "function": "minecraft:copy_state",
+              "block": "torsion:decorative_tank",
+              "properties": [
+                "clear",
+                "untinted",
+                "glowing",
+                "resistant"
+              ]
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    }
+  ],
+  "random_sequence": "torsion:blocks/decorative_tank"
+}

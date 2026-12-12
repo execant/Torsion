@@ -1,0 +1,7 @@
+{
+  "type": "torsion:grinding",
+  "input": "minecraft:cobblestone",
+  "result": {
+    "id": "minecraft:gravel"
+  }
+}

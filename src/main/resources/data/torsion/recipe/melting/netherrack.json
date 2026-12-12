@@ -1,0 +1,8 @@
+{
+  "type": "torsion:melting",
+  "input": "minecraft:netherrack",
+  "fluid": "minecraft:lava",
+  "amount": 2000,
+  "temperature": 600,
+  "energy": 480000
+}

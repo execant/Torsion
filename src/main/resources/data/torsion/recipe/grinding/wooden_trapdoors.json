@@ -1,0 +1,8 @@
+{
+  "type": "torsion:grinding",
+  "input": "#minecraft:wooden_trapdoors",
+  "result": {
+    "id": "torsion:sawdust",
+    "count": 24
+  }
+}

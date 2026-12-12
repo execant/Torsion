@@ -1,0 +1,18 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "I": "#c:ingots/steel",
+    "S": "torsion:steel_rod",
+    "B": "torsion:base_panel",
+    "G": "torsion:steel_gear"
+  },
+  "pattern": [
+    "ISB",
+    "SGB",
+    "BBB"
+  ],
+  "result": {
+    "id": "torsion:bevel_gears",
+    "count": 4
+  }
+}

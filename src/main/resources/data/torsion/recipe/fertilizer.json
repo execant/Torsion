@@ -1,0 +1,18 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "p": "torsion:pipe",
+    "I": "torsion:impeller",
+    "s": "torsion:steel_shaft",
+    "C": "minecraft:chest",
+    "P": "torsion:base_panel"
+  },
+  "pattern": [
+    "pIp",
+    " s ",
+    "PCP"
+  ],
+  "result": {
+    "id": "torsion:fertilizer"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "torsion:pulse_jet",
+  "input": "minecraft:diamond_boots",
+  "result": {
+    "id": "minecraft:diamond",
+    "count": 4
+  },
+  "temperature": 850
+}

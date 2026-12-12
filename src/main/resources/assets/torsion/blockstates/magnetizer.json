@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "torsion:block/magnetizer"
+    },
+    "facing=east": {
+      "model": "torsion:block/magnetizer",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "torsion:block/magnetizer",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "torsion:block/magnetizer",
+      "y": 270
+    }
+  }
+}

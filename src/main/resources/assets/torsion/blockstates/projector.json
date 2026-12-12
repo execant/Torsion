@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "torsion:block/projector"
+    },
+    "facing=east": {
+      "model": "torsion:block/projector",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "torsion:block/projector",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "torsion:block/projector",
+      "y": 270
+    }
+  }
+}

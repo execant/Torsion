@@ -1,0 +1,15 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "torsion:tungsten_rod",
+    "M": "torsion:machine_mount"
+  },
+  "pattern": [
+    "S",
+    "M"
+  ],
+  "result": {
+    "id": "torsion:tungsten_shaft",
+    "count": 8
+  }
+}

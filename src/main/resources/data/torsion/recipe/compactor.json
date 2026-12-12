@@ -1,0 +1,17 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "#c:ingots/steel",
+    "H": "torsion:press_head",
+    "G": "torsion:tungsten_gear_unit_16",
+    "P": "torsion:base_panel"
+  },
+  "pattern": [
+    "SHS",
+    "HGH",
+    "PHP"
+  ],
+  "result": {
+    "id": "torsion:compactor"
+  }
+}

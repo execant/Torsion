@@ -1,0 +1,8 @@
+{
+  "type": "torsion:grinding",
+  "input": "#c:ores/quartz",
+  "result": {
+    "id": "torsion:quartz_ore_flakes",
+    "count": 3
+  }
+}

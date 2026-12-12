@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "s": "#c:ingots/steel",
+    "n": "torsion:ammonium_nitrate"
+  },
+  "pattern": [
+    " s ",
+    "sns",
+    " s "
+  ],
+  "result": {
+    "id": "torsion:explosive_shell",
+    "count": 16
+  }
+}

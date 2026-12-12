@@ -1,0 +1,17 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "#c:ingots/steel",
+    "M": "torsion:steel_bearing",
+    "C": "torsion:drive_belt"
+  },
+  "pattern": [
+    "SMS",
+    "MCM",
+    "SMS"
+  ],
+  "result": {
+    "id": "torsion:power_bus",
+    "count": 4
+  }
+}

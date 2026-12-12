@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "S": "torsion:turbine",
+    "s": "torsion:tungsten_shaft_core",
+    "t": "torsion:tungsten_ingot"
+  },
+  "pattern": [
+    " tS",
+    "tst",
+    "St "
+  ],
+  "result": {
+    "id": "torsion:compound_turbine"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "torsion:centrifuge",
+  "input": "minecraft:magma_cream",
+  "outputs": [
+    {
+      "result": {
+        "id": "minecraft:slime_ball"
+      },
+      "chance": 100
+    },
+    {
+      "result": {
+        "id": "minecraft:blaze_powder"
+      },
+      "chance": 100
+    }
+  ]
+}

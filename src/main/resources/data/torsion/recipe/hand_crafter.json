@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "s": "#c:ingots/steel",
+    "g": "minecraft:gold_ingot",
+    "c": "minecraft:crafting_table"
+  },
+  "pattern": [
+    " g ",
+    "scs",
+    " g "
+  ],
+  "result": {
+    "id": "torsion:hand_crafter"
+  }
+}

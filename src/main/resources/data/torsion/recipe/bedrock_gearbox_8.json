@@ -1,0 +1,17 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "G": "torsion:bedrock_gear_unit_8",
+    "M": "torsion:machine_mount"
+  },
+  "pattern": [
+    "G",
+    "M"
+  ],
+  "result": {
+    "id": "torsion:bedrock_gearbox",
+    "components": {
+      "torsion:ratio": 8
+    }
+  }
+}

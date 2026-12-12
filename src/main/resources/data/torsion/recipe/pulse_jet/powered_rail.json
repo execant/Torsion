@@ -1,0 +1,8 @@
+{
+  "type": "torsion:pulse_jet",
+  "input": "minecraft:powered_rail",
+  "result": {
+    "id": "minecraft:gold_ingot"
+  },
+  "temperature": 532
+}

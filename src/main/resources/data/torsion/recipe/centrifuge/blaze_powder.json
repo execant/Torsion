@@ -1,0 +1,12 @@
+{
+  "type": "torsion:centrifuge",
+  "input": "minecraft:blaze_powder",
+  "outputs": [
+    {
+      "result": {
+        "id": "minecraft:gunpowder"
+      },
+      "chance": 100
+    }
+  ]
+}

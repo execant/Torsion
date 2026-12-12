@@ -1,0 +1,17 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "s": "#c:ingots/silver",
+    "n": "minecraft:note_block",
+    "c": "torsion:circuit_board"
+  },
+  "pattern": [
+    "sns",
+    "ncn",
+    "sns"
+  ],
+  "result": {
+    "id": "torsion:music_box",
+    "count": 4
+  }
+}

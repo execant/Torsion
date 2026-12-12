@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "torsion:block/aerosolizer_side",
+    "top": "torsion:block/aerosolizer_top",
+    "bottom": "torsion:block/aerosolizer_bottom"
+  }
+}

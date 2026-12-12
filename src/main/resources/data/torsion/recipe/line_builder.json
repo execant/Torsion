@@ -1,0 +1,18 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "#c:ingots/steel",
+    "b": "torsion:bedrock_alloy_ingot",
+    "p": "minecraft:piston",
+    "P": "torsion:base_panel",
+    "g": "torsion:steel_gear_unit_2"
+  },
+  "pattern": [
+    "SbS",
+    "SpS",
+    "PgP"
+  ],
+  "result": {
+    "id": "torsion:line_builder"
+  }
+}

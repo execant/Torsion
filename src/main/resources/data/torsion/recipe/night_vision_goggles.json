@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "s": "#c:ingots/steel",
+    "c": "torsion:lcd_screen",
+    "e": "minecraft:ender_eye"
+  },
+  "pattern": [
+    "scs",
+    "ese"
+  ],
+  "result": {
+    "id": "torsion:night_vision_goggles"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "torsion:block/particle_emitter"
+    }
+  }
+}

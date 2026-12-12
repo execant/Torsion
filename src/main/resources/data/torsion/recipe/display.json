@@ -1,0 +1,17 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "#c:ingots/steel",
+    "E": "torsion:silicon",
+    "C": "torsion:circuit_board",
+    "P": "torsion:base_panel"
+  },
+  "pattern": [
+    "SES",
+    "SCS",
+    " P "
+  ],
+  "result": {
+    "id": "torsion:display"
+  }
+}

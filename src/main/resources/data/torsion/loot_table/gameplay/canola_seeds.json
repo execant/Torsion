@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "torsion:canola_seeds"
+        }
+      ]
+    }
+  ],
+  "random_sequence": "torsion:gameplay/canola_seeds"
+}

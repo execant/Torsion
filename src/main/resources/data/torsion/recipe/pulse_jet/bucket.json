@@ -1,0 +1,9 @@
+{
+  "type": "torsion:pulse_jet",
+  "input": "minecraft:bucket",
+  "result": {
+    "id": "minecraft:iron_ingot",
+    "count": 3
+  },
+  "temperature": 769
+}

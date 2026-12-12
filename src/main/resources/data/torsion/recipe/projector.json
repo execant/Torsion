@@ -1,0 +1,18 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "s": "#c:ingots/steel",
+    "g": "minecraft:glass",
+    "c": "torsion:circuit_board",
+    "l": "minecraft:glowstone",
+    "p": "torsion:base_panel"
+  },
+  "pattern": [
+    "sss",
+    "gcl",
+    "ppp"
+  ],
+  "result": {
+    "id": "torsion:projector"
+  }
+}

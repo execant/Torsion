@@ -1,0 +1,19 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "torsion:silumin_ingot",
+    "C": "torsion:compressor",
+    "c": "torsion:high_temperature_combustor",
+    "T": "torsion:turbine",
+    "P": "torsion:base_panel",
+    "s": "torsion:steel_rod"
+  },
+  "pattern": [
+    "CSS",
+    "cTs",
+    "PPP"
+  ],
+  "result": {
+    "id": "torsion:microturbine"
+  }
+}

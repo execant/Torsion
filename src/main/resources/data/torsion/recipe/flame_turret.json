@@ -1,0 +1,19 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "F": "torsion:fuel_line",
+    "I": "torsion:igniter",
+    "P": "torsion:pipe",
+    "G": "torsion:impeller",
+    "S": "torsion:steel_shaft",
+    "B": "torsion:railgun_base"
+  },
+  "pattern": [
+    "FIP",
+    "GFS",
+    " FB"
+  ],
+  "result": {
+    "id": "torsion:flame_turret"
+  }
+}

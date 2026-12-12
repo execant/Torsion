@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "W": "torsion:gold_coil",
+    "N": "#c:ingots/steel",
+    "R": "minecraft:redstone"
+  },
+  "pattern": [
+    "WRW",
+    "NNN"
+  ],
+  "result": {
+    "id": "torsion:linear_induction_motor"
+  }
+}

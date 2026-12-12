@@ -1,0 +1,8 @@
+{
+  "type": "torsion:grinding",
+  "input": "#minecraft:signs",
+  "result": {
+    "id": "torsion:sawdust",
+    "count": 24
+  }
+}

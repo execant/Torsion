@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "axis=z": {
+      "model": "torsion:block/light_deck"
+    },
+    "axis=x": {
+      "model": "torsion:block/light_deck",
+      "y": 90
+    }
+  }
+}

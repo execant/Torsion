@@ -1,0 +1,15 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "torsion:steel_rod",
+    "M": "torsion:machine_mount"
+  },
+  "pattern": [
+    " S ",
+    "SSS",
+    " M "
+  ],
+  "result": {
+    "id": "torsion:cross_shaft"
+  }
+}

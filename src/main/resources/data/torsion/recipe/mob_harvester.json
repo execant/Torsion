@@ -1,0 +1,15 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "P": "torsion:base_panel",
+    "i": "torsion:igniter",
+    "e": "minecraft:ender_pearl"
+  },
+  "pattern": [
+    "PiP",
+    "PeP"
+  ],
+  "result": {
+    "id": "torsion:mob_harvester"
+  }
+}

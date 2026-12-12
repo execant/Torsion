@@ -1,0 +1,16 @@
+{
+  "type": "torsion:forging",
+  "key": {
+    "B": "torsion:bedrock_alloy_ingot"
+  },
+  "pattern": [
+    "BBB",
+    "BBB",
+    " B "
+  ],
+  "result": {
+    "id": "torsion:bedrock_drill_bit"
+  },
+  "temperature": 1000,
+  "interval": 8
+}

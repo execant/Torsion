@@ -1,0 +1,18 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "l": "minecraft:purple_dye",
+    "n": "minecraft:nether_star",
+    "d": "minecraft:diamond",
+    "s": "torsion:base_panel",
+    "g": "minecraft:gold_ingot"
+  },
+  "pattern": [
+    "lnl",
+    "ddd",
+    "sgs"
+  ],
+  "result": {
+    "id": "torsion:containment"
+  }
+}

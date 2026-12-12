@@ -1,0 +1,10 @@
+{
+  "type": "torsion:wetting",
+  "input": "minecraft:cobblestone",
+  "fluid": "torsion:jet_fuel",
+  "amount": 20,
+  "result": {
+    "id": "minecraft:netherrack"
+  },
+  "time": 80
+}

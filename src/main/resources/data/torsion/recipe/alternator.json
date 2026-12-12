@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "G": "torsion:gold_coil",
+    "C": "torsion:steel_shaft_core"
+  },
+  "pattern": [
+    "  G",
+    " C ",
+    "G  "
+  ],
+  "result": {
+    "id": "torsion:alternator"
+  }
+}

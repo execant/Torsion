@@ -1,0 +1,18 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "G": "torsion:blast_glass",
+    "m": "torsion:mirror",
+    "g": "torsion:steel_gear",
+    "p": "torsion:base_panel",
+    "c": "torsion:circuit_board"
+  },
+  "pattern": [
+    "GmG",
+    " g ",
+    "pcp"
+  ],
+  "result": {
+    "id": "torsion:solar_mirror"
+  }
+}

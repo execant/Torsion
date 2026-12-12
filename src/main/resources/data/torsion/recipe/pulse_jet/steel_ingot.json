@@ -1,0 +1,9 @@
+{
+  "type": "torsion:pulse_jet",
+  "input": "minecraft:iron_ingot",
+  "result": {
+    "id": "torsion:steel_ingot",
+    "count": 2
+  },
+  "temperature": 900
+}

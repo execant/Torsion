@@ -1,0 +1,9 @@
+{
+  "type": "torsion:friction",
+  "input": "torsion:tungsten_flakes",
+  "result": {
+    "id": "torsion:tungsten_ingot"
+  },
+  "temperature": 1350,
+  "duration": 600
+}

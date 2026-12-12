@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "s": "torsion:silumin_ingot",
+    "R": "torsion:radiator",
+    "G": "torsion:steel_gear_unit_2",
+    "g": "minecraft:gold_ingot",
+    "b": "torsion:base_panel"
+  },
+  "pattern": [
+    "sRs",
+    "gGg",
+    " b "
+  ],
+  "result": {
+    "id": "torsion:performance_upgrade"
+  }
+}

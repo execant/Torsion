@@ -1,0 +1,17 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "M": "minecraft:smooth_stone_slab",
+    "G": "torsion:stone_gear_unit_8"
+  },
+  "pattern": [
+    "MGM",
+    "MMM"
+  ],
+  "result": {
+    "id": "torsion:stone_gearbox",
+    "components": {
+      "torsion:ratio": 8
+    }
+  }
+}

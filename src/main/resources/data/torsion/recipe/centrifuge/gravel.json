@@ -1,0 +1,18 @@
+{
+  "type": "torsion:centrifuge",
+  "input": "minecraft:gravel",
+  "outputs": [
+    {
+      "result": {
+        "id": "minecraft:flint"
+      },
+      "chance": 50
+    },
+    {
+      "result": {
+        "id": "minecraft:sand"
+      },
+      "chance": 75
+    }
+  ]
+}

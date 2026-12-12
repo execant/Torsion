@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "s": "#c:ingots/steel",
+    "b": "minecraft:blaze_rod",
+    "c": "torsion:combustor",
+    "r": "minecraft:redstone"
+  },
+  "pattern": [
+    "b b",
+    "scs",
+    "srs"
+  ],
+  "result": {
+    "id": "torsion:fireball_launcher"
+  }
+}

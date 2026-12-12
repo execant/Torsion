@@ -1,0 +1,17 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "#c:ingots/steel",
+    "C": "minecraft:crafting_table",
+    "P": "torsion:base_panel",
+    "c": "torsion:circuit_board"
+  },
+  "pattern": [
+    "SCS",
+    "PcP",
+    "SPS"
+  ],
+  "result": {
+    "id": "torsion:auto_crafter"
+  }
+}

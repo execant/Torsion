@@ -1,0 +1,70 @@
+{
+  "textures": {
+    "deck": "torsion:block/light_deck",
+    "particle": "torsion:block/light_deck"
+  },
+  "render_type": "minecraft:translucent",
+  "elements": [
+    {
+      "from": [
+        0,
+        1,
+        0
+      ],
+      "to": [
+        16,
+        2.5,
+        16
+      ],
+      "shade": false,
+      "faces": {
+        "up": {
+          "texture": "#deck"
+        },
+        "down": {
+          "texture": "#deck"
+        },
+        "north": {
+          "texture": "#deck",
+          "uv": [
+            0,
+            0,
+            16,
+            1.5
+          ],
+          "cullface": "north"
+        },
+        "south": {
+          "texture": "#deck",
+          "uv": [
+            0,
+            0,
+            16,
+            1.5
+          ],
+          "cullface": "south"
+        },
+        "east": {
+          "texture": "#deck",
+          "uv": [
+            0,
+            0,
+            16,
+            1.5
+          ],
+          "cullface": "east"
+        },
+        "west": {
+          "texture": "#deck",
+          "uv": [
+            0,
+            0,
+            16,
+            1.5
+          ],
+          "cullface": "west"
+        }
+      }
+    }
+  ]
+}

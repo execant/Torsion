@@ -1,0 +1,15 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "P": "torsion:paddle_plate",
+    "G": "torsion:diamond_shaft_core"
+  },
+  "pattern": [
+    "PPP",
+    "PGP",
+    "PPP"
+  ],
+  "result": {
+    "id": "torsion:hydrokinetic_engine"
+  }
+}

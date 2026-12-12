@@ -1,0 +1,16 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "O": "minecraft:obsidian",
+    "G": "minecraft:gold_ingot",
+    "C": "torsion:combustor"
+  },
+  "pattern": [
+    "OGO",
+    "GCG",
+    "OGO"
+  ],
+  "result": {
+    "id": "torsion:area_igniter"
+  }
+}

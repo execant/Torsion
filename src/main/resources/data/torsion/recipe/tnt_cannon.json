@@ -1,0 +1,19 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "s": "#c:ingots/steel",
+    "g": "minecraft:redstone_block",
+    "c": "torsion:circuit_board",
+    "p": "torsion:base_panel",
+    "C": "torsion:compressor",
+    "r": "minecraft:chest"
+  },
+  "pattern": [
+    "sgc",
+    "pcp",
+    "pCr"
+  ],
+  "result": {
+    "id": "torsion:tnt_cannon"
+  }
+}

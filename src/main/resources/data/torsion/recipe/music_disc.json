@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "w": "minecraft:black_wool",
+    "R": "minecraft:redstone",
+    "S": "#c:ingots/steel"
+  },
+  "pattern": [
+    "wRw",
+    "RSR",
+    "wRw"
+  ],
+  "result": {
+    "id": "torsion:music_disc",
+    "count": 4
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "C": "torsion:power_module",
+    "G": "torsion:steel_gear",
+    "i": "#c:ingots/steel",
+    "I": "#c:ingots/steel",
+    "R": "minecraft:redstone"
+  },
+  "pattern": [
+    " C ",
+    "GiG",
+    "IRI"
+  ],
+  "result": {
+    "id": "torsion:dynamo"
+  }
+}

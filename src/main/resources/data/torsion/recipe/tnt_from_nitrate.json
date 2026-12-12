@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "s": "minecraft:sugar",
+    "S": "minecraft:sand",
+    "n": "torsion:ammonium_nitrate"
+  },
+  "pattern": [
+    "sns",
+    "nSn",
+    "sns"
+  ],
+  "result": {
+    "id": "minecraft:tnt",
+    "count": 2
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "torsion:grinding",
+  "input": "minecraft:clay",
+  "result": {
+    "id": "minecraft:clay_ball",
+    "count": 4
+  }
+}

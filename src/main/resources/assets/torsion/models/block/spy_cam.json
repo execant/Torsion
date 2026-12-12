@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "torsion:block/spy_cam_side",
+    "top": "torsion:block/spy_cam_top",
+    "bottom": "torsion:block/spy_cam_bottom"
+  }
+}

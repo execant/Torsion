@@ -1,0 +1,18 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "#c:ingots/steel",
+    "D": "torsion:drill_bit",
+    "G": "torsion:steel_gear_unit_2",
+    "C": "torsion:circuit_board",
+    "B": "torsion:base_panel"
+  },
+  "pattern": [
+    "SSS",
+    "DGC",
+    "BBB"
+  ],
+  "result": {
+    "id": "torsion:borer"
+  }
+}

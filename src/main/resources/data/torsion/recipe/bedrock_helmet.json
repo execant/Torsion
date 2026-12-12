@@ -1,0 +1,21 @@
+{
+  "type": "torsion:forging",
+  "key": {
+    "B": "torsion:bedrock_alloy_ingot"
+  },
+  "pattern": [
+    "BBB",
+    "B B"
+  ],
+  "result": {
+    "id": "torsion:bedrock_helmet",
+    "components": {
+      "minecraft:enchantments": {
+        "minecraft:projectile_protection": 4,
+        "minecraft:respiration": 3
+      }
+    }
+  },
+  "temperature": 1200,
+  "interval": 4
+}

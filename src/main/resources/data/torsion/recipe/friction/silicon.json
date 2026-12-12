@@ -1,0 +1,9 @@
+{
+  "type": "torsion:friction",
+  "input": "torsion:silicon_dust",
+  "result": {
+    "id": "torsion:silicon"
+  },
+  "temperature": 800,
+  "duration": 200
+}

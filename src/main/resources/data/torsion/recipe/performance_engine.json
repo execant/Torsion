@@ -1,0 +1,20 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "C": "torsion:aluminum_cylinder",
+    "r": "torsion:radiator",
+    "S": "torsion:igniter",
+    "G": "torsion:steel_gear_unit_2",
+    "s": "torsion:steel_rod",
+    "P": "torsion:base_panel",
+    "I": "torsion:impeller"
+  },
+  "pattern": [
+    "CrC",
+    "SGs",
+    "PIP"
+  ],
+  "result": {
+    "id": "torsion:performance_engine"
+  }
+}

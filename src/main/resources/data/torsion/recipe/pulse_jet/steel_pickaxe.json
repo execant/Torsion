@@ -1,0 +1,9 @@
+{
+  "type": "torsion:pulse_jet",
+  "input": "torsion:steel_pickaxe",
+  "result": {
+    "id": "torsion:steel_ingot",
+    "count": 3
+  },
+  "temperature": 685
+}

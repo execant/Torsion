@@ -1,0 +1,11 @@
+{
+  "type": "torsion:compacting",
+  "input": "torsion:anthracite",
+  "result": {
+    "id": "torsion:prismane",
+    "count": 2
+  },
+  "pressure": 550000,
+  "temperature": 800,
+  "stage": 2
+}

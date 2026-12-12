@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "torsion:block/particle_emitter_side",
+    "top": "torsion:block/particle_emitter_top",
+    "bottom": "torsion:block/particle_emitter_bottom"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "#c:ingots/steel",
+    "P": "torsion:base_panel",
+    "G": "minecraft:glass_pane",
+    "C": "torsion:compressor",
+    "s": "torsion:steel_shaft"
+  },
+  "pattern": [
+    "SPS",
+    "GCG",
+    "SsS"
+  ],
+  "result": {
+    "id": "torsion:aggregator"
+  }
+}

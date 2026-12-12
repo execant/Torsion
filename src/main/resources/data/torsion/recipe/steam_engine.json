@@ -1,0 +1,19 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "c": "minecraft:cobblestone",
+    "C": "torsion:condenser",
+    "I": "torsion:impeller",
+    "s": "torsion:steel_rod",
+    "P": "torsion:base_panel",
+    "G": "minecraft:gold_ingot"
+  },
+  "pattern": [
+    "ccc",
+    "CIs",
+    "PGP"
+  ],
+  "result": {
+    "id": "torsion:steam_engine"
+  }
+}

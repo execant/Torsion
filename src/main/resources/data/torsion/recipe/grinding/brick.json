@@ -1,0 +1,7 @@
+{
+  "type": "torsion:grinding",
+  "input": "minecraft:brick",
+  "result": {
+    "id": "minecraft:clay_ball"
+  }
+}

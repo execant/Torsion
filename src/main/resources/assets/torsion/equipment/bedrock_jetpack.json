@@ -1,0 +1,12 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "torsion:bedrock"
+      },
+      {
+        "texture": "torsion:jetpack"
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "#c:ingots/steel",
+    "G": "minecraft:glass_pane",
+    "P": "torsion:base_panel",
+    "g": "torsion:steel_gear_unit_4"
+  },
+  "pattern": [
+    "SGS",
+    "S S",
+    "PgP"
+  ],
+  "result": {
+    "id": "torsion:centrifuge"
+  }
+}

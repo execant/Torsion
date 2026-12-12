@@ -1,0 +1,17 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "I": "#c:ingots/steel",
+    "s": "torsion:saw_blade",
+    "P": "torsion:base_panel",
+    "G": "torsion:steel_gear_unit_2"
+  },
+  "pattern": [
+    "Is ",
+    "PGs",
+    "PPI"
+  ],
+  "result": {
+    "id": "torsion:woodcutter"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "type": "torsion:grinding",
+  "input": "torsion:canola_seeds",
+  "result": {
+    "id": "torsion:canola_husks"
+  }
+}

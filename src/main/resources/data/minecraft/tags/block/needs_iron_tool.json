@@ -1,0 +1,14 @@
+{
+  "values": [
+    "torsion:tungsten_shaft",
+    "torsion:tungsten_gearbox",
+    "torsion:diamond_shaft",
+    "torsion:diamond_gearbox",
+    "torsion:tungsten_flywheel",
+    "torsion:depleted_uranium_flywheel",
+    "torsion:lonsdaleite_block",
+    "torsion:blast_glass",
+    "torsion:blast_pane",
+    "torsion:bedrock_pipe"
+  ]
+}

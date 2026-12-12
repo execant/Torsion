@@ -1,0 +1,17 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "s": "#c:ingots/steel",
+    "p": "torsion:base_panel",
+    "I": "torsion:impeller",
+    "S": "torsion:sonar_unit"
+  },
+  "pattern": [
+    "sps",
+    "I S",
+    "sps"
+  ],
+  "result": {
+    "id": "torsion:air_gun"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "torsion:block/lamp_side",
+    "top": "torsion:block/lamp_top",
+    "bottom": "torsion:block/lamp_bottom"
+  }
+}

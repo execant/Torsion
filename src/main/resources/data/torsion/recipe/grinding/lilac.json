@@ -1,0 +1,8 @@
+{
+  "type": "torsion:grinding",
+  "input": "minecraft:lilac",
+  "result": {
+    "id": "minecraft:magenta_dye",
+    "count": 6
+  }
+}

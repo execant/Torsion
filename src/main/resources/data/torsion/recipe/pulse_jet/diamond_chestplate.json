@@ -1,0 +1,9 @@
+{
+  "type": "torsion:pulse_jet",
+  "input": "minecraft:diamond_chestplate",
+  "result": {
+    "id": "minecraft:diamond",
+    "count": 8
+  },
+  "temperature": 850
+}

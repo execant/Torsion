@@ -1,0 +1,20 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "S": "#c:ingots/steel",
+    "O": "minecraft:obsidian",
+    "G": "minecraft:glass",
+    "g": "minecraft:glowstone",
+    "d": "minecraft:gold_ingot",
+    "P": "torsion:base_panel"
+  },
+  "pattern": [
+    "ISO",
+    "Ggd",
+    "IPO"
+  ],
+  "result": {
+    "id": "torsion:floodlight"
+  }
+}

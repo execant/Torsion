@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "W": "minecraft:water_bucket",
+    "S": "torsion:sawdust",
+    "R": "minecraft:stone"
+  },
+  "pattern": [
+    " W ",
+    "SSS",
+    "RRR"
+  ],
+  "result": {
+    "id": "minecraft:paper",
+    "count": 8
+  }
+}

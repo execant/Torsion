@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "S": "#c:ingots/steel",
+    "D": "minecraft:diamond",
+    "O": "minecraft:obsidian",
+    "B": "torsion:bedrock_dust"
+  },
+  "pattern": [
+    "SOD",
+    "ODB",
+    "DBB"
+  ],
+  "result": {
+    "id": "torsion:press_head"
+  }
+}

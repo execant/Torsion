@@ -1,0 +1,8 @@
+{
+  "type": "torsion:melting",
+  "input": "torsion:ethanol_crystals",
+  "fluid": "torsion:ethanol",
+  "amount": 1000,
+  "temperature": 180,
+  "energy": 6000
+}

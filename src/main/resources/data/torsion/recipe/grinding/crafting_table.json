@@ -1,0 +1,8 @@
+{
+  "type": "torsion:grinding",
+  "input": "minecraft:crafting_table",
+  "result": {
+    "id": "torsion:sawdust",
+    "count": 16
+  }
+}

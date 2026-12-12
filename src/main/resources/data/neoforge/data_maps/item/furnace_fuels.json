@@ -1,0 +1,19 @@
+{
+  "values": {
+    "torsion:coke": {
+      "burn_time": 2400
+    },
+    "torsion:anthracite": {
+      "burn_time": 4800
+    },
+    "torsion:coke_block": {
+      "burn_time": 24000
+    },
+    "torsion:anthracite_block": {
+      "burn_time": 48000
+    },
+    "torsion:sawdust": {
+      "burn_time": 50
+    }
+  }
+}

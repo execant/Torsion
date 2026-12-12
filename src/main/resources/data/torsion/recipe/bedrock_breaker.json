@@ -1,0 +1,18 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "B": "torsion:base_panel",
+    "D": "minecraft:diamond",
+    "t": "torsion:tungsten_ingot",
+    "S": "#c:ingots/steel",
+    "O": "minecraft:obsidian"
+  },
+  "pattern": [
+    "BDt",
+    "BSO",
+    "BDt"
+  ],
+  "result": {
+    "id": "torsion:bedrock_breaker"
+  }
+}

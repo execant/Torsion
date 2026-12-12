@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "north": "torsion:block/pipe_pump_front",
+    "south": "torsion:block/pipe_pump_back",
+    "east": "torsion:block/pipe_pump_side",
+    "west": "torsion:block/pipe_pump_side",
+    "up": "torsion:block/pipe_pump_side",
+    "down": "torsion:block/pipe_pump_side",
+    "particle": "torsion:block/pipe_pump_side"
+  }
+}

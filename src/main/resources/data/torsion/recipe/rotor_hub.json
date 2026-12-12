@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "G": "torsion:steel_gear",
+    "B": "torsion:steel_bearing",
+    "C": "torsion:steel_shaft_core"
+  },
+  "pattern": [
+    "  B",
+    " C ",
+    "G  "
+  ],
+  "result": {
+    "id": "torsion:rotor_hub"
+  }
+}

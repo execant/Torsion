@@ -1,0 +1,17 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "P": "torsion:cylinder",
+    "G": "torsion:steel_gear",
+    "A": "torsion:railgun_aiming_unit",
+    "B": "torsion:railgun_base"
+  },
+  "pattern": [
+    "PPG",
+    " GA",
+    "  B"
+  ],
+  "result": {
+    "id": "torsion:gatling_gun"
+  }
+}

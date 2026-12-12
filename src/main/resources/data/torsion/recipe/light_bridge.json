@@ -1,0 +1,18 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "g": "minecraft:glass",
+    "B": "torsion:base_panel",
+    "S": "#c:ingots/steel",
+    "D": "minecraft:diamond"
+  },
+  "pattern": [
+    "GgG",
+    "BgS",
+    "BBD"
+  ],
+  "result": {
+    "id": "torsion:light_bridge"
+  }
+}

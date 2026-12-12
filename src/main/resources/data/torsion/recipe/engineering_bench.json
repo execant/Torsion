@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "C": "minecraft:crafting_table",
+    "S": "#c:ingots/steel",
+    "B": "minecraft:bricks",
+    "s": "minecraft:smooth_stone_slab",
+    "r": "minecraft:redstone"
+  },
+  "pattern": [
+    " C ",
+    "SBS",
+    "srs"
+  ],
+  "result": {
+    "id": "torsion:engineering_bench"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:redstone",
+    "torsion:gold_ore_flakes"
+  ],
+  "result": {
+    "id": "torsion:red_gold_dust",
+    "count": 2
+  }
+}

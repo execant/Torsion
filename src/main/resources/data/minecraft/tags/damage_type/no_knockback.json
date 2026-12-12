@@ -1,0 +1,11 @@
+{
+  "values": [
+    "torsion:laser",
+    "torsion:turret",
+    "torsion:flak",
+    "torsion:railgun",
+    "torsion:flame",
+    "torsion:sonic",
+    "torsion:shock"
+  ]
+}

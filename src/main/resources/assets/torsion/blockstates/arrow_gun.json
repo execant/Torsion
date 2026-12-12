@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "torsion:block/arrow_gun"
+    },
+    "facing=east": {
+      "model": "torsion:block/arrow_gun",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "torsion:block/arrow_gun",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "torsion:block/arrow_gun",
+      "y": 270
+    }
+  }
+}

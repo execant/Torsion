@@ -1,0 +1,18 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "s": "#c:ingots/steel",
+    "g": "torsion:steel_gear_unit_2",
+    "p": "torsion:base_panel",
+    "C": "torsion:compressor",
+    "r": "minecraft:chest"
+  },
+  "pattern": [
+    "s g",
+    "pgp",
+    "pCr"
+  ],
+  "result": {
+    "id": "torsion:item_cannon"
+  }
+}

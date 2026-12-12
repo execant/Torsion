@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "torsion:block/cave_scanner_side",
+    "top": "torsion:block/cave_scanner_top",
+    "bottom": "torsion:block/cave_scanner_bottom"
+  }
+}

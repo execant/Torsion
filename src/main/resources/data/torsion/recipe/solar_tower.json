@@ -1,0 +1,16 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "p": "torsion:base_panel",
+    "P": "torsion:pipe",
+    "d": "#c:dyes/black"
+  },
+  "pattern": [
+    "pPp",
+    "dPd",
+    "pPp"
+  ],
+  "result": {
+    "id": "torsion:solar_tower"
+  }
+}

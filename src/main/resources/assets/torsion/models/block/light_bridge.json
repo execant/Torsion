@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "north": "torsion:block/light_bridge_front",
+    "south": "torsion:block/light_bridge_back",
+    "east": "torsion:block/light_bridge_side",
+    "west": "torsion:block/light_bridge_side",
+    "up": "torsion:block/light_bridge_side",
+    "down": "torsion:block/light_bridge_side",
+    "particle": "torsion:block/light_bridge_side"
+  }
+}

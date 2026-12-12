@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "P": "torsion:pipe",
+    "S": "#c:ingots/steel"
+  },
+  "pattern": [
+    "SPS",
+    "PSP",
+    "SPS"
+  ],
+  "result": {
+    "id": "torsion:condenser",
+    "count": 2
+  }
+}

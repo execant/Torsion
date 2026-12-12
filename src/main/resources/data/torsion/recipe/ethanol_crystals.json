@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.5,
+  "ingredient": "torsion:filtered_sludge",
+  "result": {
+    "id": "torsion:ethanol_crystals"
+  }
+}

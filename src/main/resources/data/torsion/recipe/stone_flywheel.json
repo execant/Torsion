@@ -1,0 +1,14 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "W": "torsion:stone_flywheel_core",
+    "M": "torsion:machine_mount"
+  },
+  "pattern": [
+    "W",
+    "M"
+  ],
+  "result": {
+    "id": "torsion:stone_flywheel"
+  }
+}

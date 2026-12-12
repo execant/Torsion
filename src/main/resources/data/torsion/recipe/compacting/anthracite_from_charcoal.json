@@ -1,0 +1,11 @@
+{
+  "type": "torsion:compacting",
+  "input": "minecraft:charcoal",
+  "result": {
+    "id": "torsion:anthracite",
+    "count": 3
+  },
+  "pressure": 550000,
+  "temperature": 800,
+  "stage": 1
+}

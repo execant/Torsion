@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "torsion:block/self_destruct_side",
+    "top": "torsion:block/self_destruct_top",
+    "bottom": "torsion:block/self_destruct_bottom"
+  }
+}

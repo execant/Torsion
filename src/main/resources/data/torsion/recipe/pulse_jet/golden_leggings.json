@@ -1,0 +1,9 @@
+{
+  "type": "torsion:pulse_jet",
+  "input": "minecraft:golden_leggings",
+  "result": {
+    "id": "minecraft:gold_ingot",
+    "count": 7
+  },
+  "temperature": 532
+}

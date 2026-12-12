@@ -1,0 +1,19 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "L": "minecraft:iron_ingot",
+    "C": "torsion:gold_coil",
+    "c": "minecraft:copper_ingot",
+    "s": "#c:ingots/silver",
+    "P": "torsion:base_panel",
+    "S": "torsion:diamond_shaft_core"
+  },
+  "pattern": [
+    "LCL",
+    "scs",
+    "PSP"
+  ],
+  "result": {
+    "id": "torsion:magnetostatic_engine"
+  }
+}

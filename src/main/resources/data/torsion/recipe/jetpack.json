@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "C": "torsion:combustor",
+    "R": "torsion:reservoir",
+    "c": "torsion:compressor",
+    "B": "torsion:base_panel",
+    "d": "torsion:diffuser"
+  },
+  "pattern": [
+    "CRC",
+    "cBc",
+    "d d"
+  ],
+  "result": {
+    "id": "torsion:jetpack"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "torsion:forging",
+  "key": {
+    "s": "torsion:bedrock_shaft",
+    "S": "#c:ingots/steel",
+    "G": "minecraft:glass_pane"
+  },
+  "pattern": [
+    "sSS",
+    "SsS",
+    "SSG"
+  ],
+  "result": {
+    "id": "torsion:integrated_gearbox_housing"
+  },
+  "temperature": 1200,
+  "interval": 2
+}

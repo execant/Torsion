@@ -1,0 +1,13 @@
+{
+  "type": "torsion:centrifuge",
+  "input": "minecraft:melon_slice",
+  "outputs": [
+    {
+      "result": {
+        "id": "minecraft:melon_seeds",
+        "count": 4
+      },
+      "chance": 100
+    }
+  ]
+}

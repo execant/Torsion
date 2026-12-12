@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 1,
+  "ingredient": "torsion:gold_ore_flakes",
+  "result": {
+    "id": "minecraft:gold_ingot"
+  }
+}

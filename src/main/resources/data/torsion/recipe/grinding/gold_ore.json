@@ -1,0 +1,8 @@
+{
+  "type": "torsion:grinding",
+  "input": "#c:ores/gold",
+  "result": {
+    "id": "torsion:gold_ore_flakes",
+    "count": 3
+  }
+}

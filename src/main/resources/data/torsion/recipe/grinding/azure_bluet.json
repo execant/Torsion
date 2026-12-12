@@ -1,0 +1,8 @@
+{
+  "type": "torsion:grinding",
+  "input": "minecraft:azure_bluet",
+  "result": {
+    "id": "minecraft:light_gray_dye",
+    "count": 6
+  }
+}

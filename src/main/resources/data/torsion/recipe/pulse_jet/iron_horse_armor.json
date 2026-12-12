@@ -1,0 +1,9 @@
+{
+  "type": "torsion:pulse_jet",
+  "input": "minecraft:iron_horse_armor",
+  "result": {
+    "id": "minecraft:iron_ingot",
+    "count": 7
+  },
+  "temperature": 769
+}

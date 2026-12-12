@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "O": "minecraft:obsidian",
+    "g": "minecraft:glowstone",
+    "t": "torsion:tungsten_ingot",
+    "G": "torsion:blast_glass"
+  },
+  "pattern": [
+    "OOO",
+    "gtG",
+    "OOO"
+  ],
+  "result": {
+    "id": "torsion:barrel"
+  }
+}

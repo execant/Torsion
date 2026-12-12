@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "S": "#c:ingots/steel",
+    "R": "minecraft:redstone",
+    "G": "minecraft:gold_ingot"
+  },
+  "pattern": [
+    "G G",
+    "SRS",
+    "SSS"
+  ],
+  "result": {
+    "id": "torsion:igniter"
+  }
+}

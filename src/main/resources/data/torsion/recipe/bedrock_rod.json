@@ -1,0 +1,18 @@
+{
+  "type": "torsion:forging",
+  "key": {
+    "D": "torsion:bedrock_dust",
+    "S": "torsion:steel_rod"
+  },
+  "pattern": [
+    " D ",
+    "DSD",
+    " D "
+  ],
+  "result": {
+    "id": "torsion:bedrock_rod",
+    "count": 4
+  },
+  "temperature": 1000,
+  "interval": 2
+}

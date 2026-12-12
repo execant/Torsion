@@ -1,0 +1,17 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "p": "torsion:pipe",
+    "S": "#c:ingots/steel",
+    "P": "torsion:base_panel",
+    "I": "torsion:impeller"
+  },
+  "pattern": [
+    "p p",
+    "SpS",
+    "PIP"
+  ],
+  "result": {
+    "id": "torsion:defoliator"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "s": "#c:ingots/steel",
+    "r": "minecraft:redstone",
+    "Q": "minecraft:clock",
+    "q": "minecraft:quartz",
+    "E": "minecraft:ender_pearl"
+  },
+  "pattern": [
+    "rQr",
+    "qsq",
+    "rEr"
+  ],
+  "result": {
+    "id": "torsion:redstone_upgrade"
+  }
+}

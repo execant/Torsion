@@ -1,0 +1,15 @@
+{
+  "type": "torsion:forging",
+  "key": {
+    "B": "torsion:bedrock_alloy_ingot"
+  },
+  "pattern": [
+    " B",
+    "B "
+  ],
+  "result": {
+    "id": "torsion:bedrock_shears"
+  },
+  "temperature": 1000,
+  "interval": 4
+}

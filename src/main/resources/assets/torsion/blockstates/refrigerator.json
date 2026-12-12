@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "torsion:block/refrigerator"
+    },
+    "facing=east": {
+      "model": "torsion:block/refrigerator",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "torsion:block/refrigerator",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "torsion:block/refrigerator",
+      "y": 270
+    }
+  }
+}

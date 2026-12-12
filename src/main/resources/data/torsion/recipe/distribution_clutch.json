@@ -1,0 +1,19 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "s": "#c:ingots/steel",
+    "g": "torsion:steel_gear",
+    "S": "torsion:steel_rod",
+    "G": "torsion:steel_gear_unit_2",
+    "P": "torsion:base_panel",
+    "r": "torsion:circuit_board"
+  },
+  "pattern": [
+    "sgs",
+    "SGS",
+    "PrP"
+  ],
+  "result": {
+    "id": "torsion:distribution_clutch"
+  }
+}

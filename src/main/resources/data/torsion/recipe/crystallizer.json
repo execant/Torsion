@@ -1,0 +1,17 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "#c:ingots/steel",
+    "F": "torsion:cooling_fin",
+    "I": "torsion:impeller",
+    "P": "torsion:base_panel"
+  },
+  "pattern": [
+    "SFS",
+    "FIF",
+    "PPP"
+  ],
+  "result": {
+    "id": "torsion:crystallizer"
+  }
+}

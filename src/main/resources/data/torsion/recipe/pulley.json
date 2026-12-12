@@ -1,0 +1,17 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "s": "#c:ingots/steel",
+    "P": "torsion:base_panel",
+    "H": "torsion:steel_shaft_core"
+  },
+  "pattern": [
+    "sPs",
+    " H ",
+    "sPs"
+  ],
+  "result": {
+    "id": "torsion:pulley",
+    "count": 2
+  }
+}

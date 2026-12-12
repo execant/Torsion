@@ -1,0 +1,8 @@
+{
+  "type": "torsion:grinding",
+  "input": "minecraft:rose_bush",
+  "result": {
+    "id": "minecraft:red_dye",
+    "count": 6
+  }
+}

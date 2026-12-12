@@ -1,0 +1,14 @@
+{
+  "values": {
+    "#minecraft:saplings": 1,
+    "#minecraft:leaves": 2,
+    "minecraft:short_grass": 2,
+    "minecraft:vine": 2,
+    "minecraft:lily_pad": 1,
+    "minecraft:poppy": 1,
+    "minecraft:dandelion": 1,
+    "minecraft:sugar_cane": 1,
+    "minecraft:potato": 1,
+    "torsion:sawdust": 1
+  }
+}

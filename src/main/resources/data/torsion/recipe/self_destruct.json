@@ -1,0 +1,17 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "#c:ingots/steel",
+    "T": "minecraft:tnt",
+    "C": "torsion:circuit_board",
+    "s": "torsion:steel_shaft"
+  },
+  "pattern": [
+    "STS",
+    "TCs",
+    "STS"
+  ],
+  "result": {
+    "id": "torsion:self_destruct"
+  }
+}

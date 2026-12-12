@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "G": "torsion:diamond_gear_unit_2",
+    "B": "torsion:diamond_rod"
+  },
+  "pattern": [
+    " GB",
+    "BG "
+  ],
+  "result": {
+    "id": "torsion:diamond_gear_unit_4"
+  }
+}

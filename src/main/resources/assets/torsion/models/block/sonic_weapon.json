@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "torsion:block/sonic_weapon_side",
+    "top": "torsion:block/sonic_weapon_top",
+    "bottom": "torsion:block/sonic_weapon_bottom"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "#c:ingots/steel",
+    "P": "torsion:base_panel"
+  },
+  "pattern": [
+    " S ",
+    "S S",
+    "PPP"
+  ],
+  "result": {
+    "id": "torsion:composter"
+  }
+}

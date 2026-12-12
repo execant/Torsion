@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "S": "torsion:steel_rod",
+    "I": "#c:ingots/steel",
+    "P": "torsion:base_panel"
+  },
+  "pattern": [
+    " S ",
+    " I ",
+    " P "
+  ],
+  "result": {
+    "id": "torsion:propeller_blade"
+  }
+}

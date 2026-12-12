@@ -1,0 +1,16 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "torsion:steel_rod",
+    "M": "torsion:machine_mount",
+    "R": "minecraft:redstone"
+  },
+  "pattern": [
+    "S",
+    "M",
+    "R"
+  ],
+  "result": {
+    "id": "torsion:clutch"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "torsion:block/anti_aircraft_gun"
+    },
+    "hanging=true": {
+      "model": "torsion:block/anti_aircraft_gun",
+      "x": 180
+    }
+  }
+}

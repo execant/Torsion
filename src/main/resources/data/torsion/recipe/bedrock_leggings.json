@@ -1,0 +1,21 @@
+{
+  "type": "torsion:forging",
+  "key": {
+    "B": "torsion:bedrock_alloy_ingot"
+  },
+  "pattern": [
+    "BBB",
+    "B B",
+    "B B"
+  ],
+  "result": {
+    "id": "torsion:bedrock_leggings",
+    "components": {
+      "minecraft:enchantments": {
+        "minecraft:fire_protection": 4
+      }
+    }
+  },
+  "temperature": 1200,
+  "interval": 4
+}

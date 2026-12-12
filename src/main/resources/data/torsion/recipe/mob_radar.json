@@ -1,0 +1,18 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "R": "torsion:radar_unit",
+    "S": "torsion:lcd_screen",
+    "G": "torsion:steel_gear_unit_2",
+    "P": "torsion:base_panel",
+    "C": "torsion:circuit_board"
+  },
+  "pattern": [
+    " RS",
+    " G ",
+    "PCP"
+  ],
+  "result": {
+    "id": "torsion:mob_radar"
+  }
+}

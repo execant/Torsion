@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.5,
+  "ingredient": "torsion:redstone_ore_flakes",
+  "result": {
+    "id": "minecraft:redstone",
+    "count": 4
+  }
+}

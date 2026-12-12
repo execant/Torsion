@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "top": "torsion:block/engineering_bench_top",
+    "bottom": "torsion:block/engineering_bench_bottom",
+    "side": "torsion:block/engineering_bench_side",
+    "front": "torsion:block/engineering_bench_front"
+  }
+}

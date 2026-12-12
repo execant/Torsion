@@ -1,0 +1,9 @@
+{
+  "type": "torsion:pulse_jet",
+  "input": "minecraft:diamond_axe",
+  "result": {
+    "id": "minecraft:diamond",
+    "count": 3
+  },
+  "temperature": 850
+}

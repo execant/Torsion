@@ -1,0 +1,18 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "B": "torsion:diamond_bearing",
+    "S": "torsion:bedrock_rod",
+    "s": "torsion:circuit_board",
+    "M": "torsion:machine_mount",
+    "c": "torsion:lcd_screen"
+  },
+  "pattern": [
+    "BSB",
+    "BSB",
+    "sMc"
+  ],
+  "result": {
+    "id": "torsion:cvt"
+  }
+}

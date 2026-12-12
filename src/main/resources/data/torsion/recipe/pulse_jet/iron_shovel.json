@@ -1,0 +1,8 @@
+{
+  "type": "torsion:pulse_jet",
+  "input": "minecraft:iron_shovel",
+  "result": {
+    "id": "minecraft:iron_ingot"
+  },
+  "temperature": 769
+}

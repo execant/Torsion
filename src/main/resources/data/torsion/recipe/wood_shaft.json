@@ -1,0 +1,15 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "B": "#minecraft:planks",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "BSB",
+    "BBB"
+  ],
+  "result": {
+    "id": "torsion:wood_shaft",
+    "count": 8
+  }
+}

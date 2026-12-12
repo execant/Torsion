@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "top": "torsion:block/foundry_top",
+    "bottom": "torsion:block/foundry_bottom",
+    "side": "torsion:block/foundry_side",
+    "front": "torsion:block/foundry_front"
+  }
+}

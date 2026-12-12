@@ -1,0 +1,18 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "G": "torsion:gold_coil",
+    "D": "minecraft:diamond_block",
+    "s": "torsion:bedrock_shaft_core",
+    "P": "torsion:base_panel",
+    "n": "minecraft:nether_star"
+  },
+  "pattern": [
+    "GDG",
+    "GsG",
+    "PnP"
+  ],
+  "result": {
+    "id": "torsion:emp"
+  }
+}

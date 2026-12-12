@@ -1,0 +1,22 @@
+{
+  "type": "torsion:forging",
+  "key": {
+    "B": "torsion:bedrock_alloy_ingot",
+    "S": "torsion:steel_rod"
+  },
+  "pattern": [
+    " B ",
+    "  B",
+    "SB "
+  ],
+  "result": {
+    "id": "torsion:bedrock_sickle",
+    "components": {
+      "minecraft:enchantments": {
+        "minecraft:fortune": 5
+      }
+    }
+  },
+  "temperature": 1000,
+  "interval": 4
+}

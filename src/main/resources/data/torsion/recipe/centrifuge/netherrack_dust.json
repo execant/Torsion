@@ -1,0 +1,18 @@
+{
+  "type": "torsion:centrifuge",
+  "input": "torsion:netherrack_dust",
+  "outputs": [
+    {
+      "result": {
+        "id": "minecraft:glowstone_dust"
+      },
+      "chance": 25
+    },
+    {
+      "result": {
+        "id": "minecraft:gunpowder"
+      },
+      "chance": 80
+    }
+  ]
+}

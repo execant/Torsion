@@ -1,0 +1,10 @@
+{
+  "type": "torsion:wetting",
+  "input": "minecraft:sand",
+  "fluid": "torsion:lubricant",
+  "amount": 500,
+  "result": {
+    "id": "minecraft:soul_sand"
+  },
+  "time": 200
+}

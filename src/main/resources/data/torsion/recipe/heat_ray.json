@@ -1,0 +1,19 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "O": "minecraft:obsidian",
+    "B": "torsion:emitter_bulb",
+    "L": "torsion:lens",
+    "b": "torsion:barrel",
+    "p": "torsion:base_panel",
+    "P": "torsion:power_module"
+  },
+  "pattern": [
+    "OOO",
+    "BLb",
+    "pPp"
+  ],
+  "result": {
+    "id": "torsion:heat_ray"
+  }
+}

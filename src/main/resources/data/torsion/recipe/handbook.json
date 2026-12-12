@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "R": "minecraft:redstone",
+    "I": "minecraft:iron_ingot",
+    "P": "minecraft:paper"
+  },
+  "pattern": [
+    "RIR",
+    "PPP",
+    "PPP"
+  ],
+  "result": {
+    "id": "torsion:handbook"
+  }
+}

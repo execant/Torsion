@@ -1,0 +1,16 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "p": "torsion:pipe",
+    "I": "torsion:impeller",
+    "P": "torsion:base_panel"
+  },
+  "pattern": [
+    "ppp",
+    " p ",
+    "PIP"
+  ],
+  "result": {
+    "id": "torsion:lawn_sprinkler"
+  }
+}

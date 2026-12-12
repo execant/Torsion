@@ -1,0 +1,17 @@
+{
+  "type": "torsion:forging",
+  "key": {
+    "W": "minecraft:diamond",
+    "G": "torsion:tungsten_gear"
+  },
+  "pattern": [
+    " W ",
+    "WGW",
+    " W "
+  ],
+  "result": {
+    "id": "torsion:diamond_gear",
+    "count": 6
+  },
+  "temperature": 1400
+}

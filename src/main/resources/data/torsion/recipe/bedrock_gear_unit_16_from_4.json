@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "G": "torsion:bedrock_gear_unit_4",
+    "B": "torsion:bedrock_rod"
+  },
+  "pattern": [
+    " GB",
+    "BG "
+  ],
+  "result": {
+    "id": "torsion:bedrock_gear_unit_16"
+  }
+}

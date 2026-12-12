@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "S": "#c:ingots/steel"
+  },
+  "pattern": [
+    "SSS"
+  ],
+  "result": {
+    "id": "torsion:base_panel",
+    "count": 3
+  }
+}

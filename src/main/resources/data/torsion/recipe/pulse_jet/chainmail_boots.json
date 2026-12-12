@@ -1,0 +1,9 @@
+{
+  "type": "torsion:pulse_jet",
+  "input": "minecraft:chainmail_boots",
+  "result": {
+    "id": "minecraft:iron_ingot",
+    "count": 2
+  },
+  "temperature": 769
+}

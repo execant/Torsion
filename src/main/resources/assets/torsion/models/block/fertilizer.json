@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "torsion:block/fertilizer_side",
+    "top": "torsion:block/fertilizer_top",
+    "bottom": "torsion:block/fertilizer_bottom"
+  }
+}

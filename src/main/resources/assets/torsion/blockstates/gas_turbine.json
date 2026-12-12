@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "torsion:block/gas_turbine"
+    },
+    "facing=east": {
+      "model": "torsion:block/gas_turbine",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "torsion:block/gas_turbine",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "torsion:block/gas_turbine",
+      "y": 270
+    }
+  }
+}

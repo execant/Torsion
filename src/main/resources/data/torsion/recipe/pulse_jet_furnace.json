@@ -1,0 +1,19 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "O": "minecraft:obsidian",
+    "C": "torsion:compressor",
+    "D": "torsion:diffuser",
+    "P": "torsion:pipe",
+    "c": "torsion:combustor",
+    "B": "torsion:base_panel"
+  },
+  "pattern": [
+    "OCD",
+    "PcO",
+    "BBB"
+  ],
+  "result": {
+    "id": "torsion:pulse_jet_furnace"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "s": "#c:ingots/steel",
+    "p": "torsion:pipe",
+    "c": "torsion:compressor",
+    "a": "torsion:railgun_aiming_unit",
+    "b": "torsion:railgun_base"
+  },
+  "pattern": [
+    "sss",
+    "ppc",
+    " ba"
+  ],
+  "result": {
+    "id": "torsion:anti_aircraft_gun"
+  }
+}

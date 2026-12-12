@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "torsion:block/van_de_graaff"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "type": "torsion:recycling",
+  "ingredients": [
+    "torsion:steel_rod"
+  ],
+  "scrap": 9
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "G": "torsion:steel_gear",
+    "b": "torsion:steel_boots",
+    "g": "torsion:steel_gear_unit_2",
+    "S": "torsion:tension_coil",
+    "B": "torsion:base_panel"
+  },
+  "pattern": [
+    "GbG",
+    "SgS",
+    "B B"
+  ],
+  "result": {
+    "id": "torsion:spring_boots"
+  }
+}

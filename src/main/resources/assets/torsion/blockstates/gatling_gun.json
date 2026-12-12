@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "torsion:block/gatling_gun"
+    },
+    "hanging=true": {
+      "model": "torsion:block/gatling_gun",
+      "x": 180
+    }
+  }
+}

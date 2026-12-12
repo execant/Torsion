@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "torsion:block/clutch"
+    },
+    "facing=east": {
+      "model": "torsion:block/clutch",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "torsion:block/clutch",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "torsion:block/clutch",
+      "y": 270
+    },
+    "facing=up": {
+      "model": "torsion:block/clutch",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "torsion:block/clutch",
+      "x": 90
+    }
+  }
+}

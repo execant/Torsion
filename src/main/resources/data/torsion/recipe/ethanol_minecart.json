@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "g": "torsion:gasoline_engine",
+    "m": "minecraft:minecart"
+  },
+  "pattern": [
+    "g",
+    "m"
+  ],
+  "result": {
+    "id": "torsion:ethanol_minecart"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "#c:ingots/steel",
+    "C": "minecraft:chest"
+  },
+  "pattern": [
+    "SSS",
+    "SCS",
+    "S S"
+  ],
+  "result": {
+    "id": "torsion:block_filler"
+  }
+}

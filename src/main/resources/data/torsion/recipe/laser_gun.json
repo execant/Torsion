@@ -1,0 +1,20 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "C": "torsion:emitter_bulb",
+    "L": "torsion:lens",
+    "B": "torsion:barrel",
+    "A": "torsion:railgun_aiming_unit",
+    "P": "torsion:power_module",
+    "G": "torsion:steel_gear_unit_2",
+    "b": "torsion:railgun_base"
+  },
+  "pattern": [
+    "CLB",
+    "APG",
+    " b "
+  ],
+  "result": {
+    "id": "torsion:laser_gun"
+  }
+}

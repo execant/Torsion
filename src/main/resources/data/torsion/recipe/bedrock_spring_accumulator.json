@@ -1,0 +1,16 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "B": "torsion:brake",
+    "C": "torsion:bedrock_coil",
+    "S": "torsion:bedrock_shaft_core",
+    "M": "torsion:machine_mount"
+  },
+  "pattern": [
+    "BCS",
+    " M "
+  ],
+  "result": {
+    "id": "torsion:bedrock_spring_accumulator"
+  }
+}

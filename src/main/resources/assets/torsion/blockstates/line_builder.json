@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "torsion:block/line_builder"
+    },
+    "facing=east": {
+      "model": "torsion:block/line_builder",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "torsion:block/line_builder",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "torsion:block/line_builder",
+      "y": 270
+    },
+    "facing=up": {
+      "model": "torsion:block/line_builder",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "torsion:block/line_builder",
+      "x": 90
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "#c:ingots/steel",
+    "s": "torsion:lcd_screen",
+    "P": "torsion:base_panel",
+    "R": "torsion:radar_unit",
+    "C": "torsion:circuit_board"
+  },
+  "pattern": [
+    "SsS",
+    "PCP",
+    "SRS"
+  ],
+  "result": {
+    "id": "torsion:gpr"
+  }
+}

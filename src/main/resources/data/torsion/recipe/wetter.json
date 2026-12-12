@@ -1,0 +1,17 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "#c:ingots/steel",
+    "g": "minecraft:glass_pane",
+    "m": "torsion:mixer",
+    "P": "torsion:base_panel"
+  },
+  "pattern": [
+    "S S",
+    "gmg",
+    "SPS"
+  ],
+  "result": {
+    "id": "torsion:wetter"
+  }
+}

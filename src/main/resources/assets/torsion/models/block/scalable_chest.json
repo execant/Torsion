@@ -1,0 +1,46 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "torsion:block/scalable_chest_side",
+    "north": "torsion:block/scalable_chest_back",
+    "south": "torsion:block/scalable_chest_front",
+    "east": "torsion:block/scalable_chest_side",
+    "west": "torsion:block/scalable_chest_side",
+    "up": "torsion:block/scalable_chest_top",
+    "down": "torsion:block/scalable_chest_top"
+  },
+  "elements": [
+    {
+      "from": [
+        1,
+        0,
+        1
+      ],
+      "to": [
+        15,
+        14,
+        15
+      ],
+      "faces": {
+        "north": {
+          "texture": "#north"
+        },
+        "south": {
+          "texture": "#south"
+        },
+        "east": {
+          "texture": "#east"
+        },
+        "west": {
+          "texture": "#west"
+        },
+        "up": {
+          "texture": "#up"
+        },
+        "down": {
+          "texture": "#down"
+        }
+      }
+    }
+  ]
+}

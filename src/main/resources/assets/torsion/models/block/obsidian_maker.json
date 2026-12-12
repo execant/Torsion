@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "torsion:block/obsidian_maker_side",
+    "top": "torsion:block/obsidian_maker_top",
+    "bottom": "torsion:block/obsidian_maker_bottom"
+  }
+}

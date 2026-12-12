@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "torsion:block/wetter_side",
+    "top": "torsion:block/wetter_top",
+    "bottom": "torsion:block/wetter_bottom"
+  }
+}

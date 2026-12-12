@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "S": "#c:ingots/steel",
+    "R": "minecraft:redstone",
+    "N": "minecraft:note_block",
+    "C": "torsion:circuit_board"
+  },
+  "pattern": [
+    " S ",
+    "SNS",
+    "RCR"
+  ],
+  "result": {
+    "id": "torsion:sonar_unit"
+  }
+}

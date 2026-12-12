@@ -1,0 +1,16 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "minecraft:sandstone",
+    "G": "#c:glass_blocks"
+  },
+  "pattern": [
+    "SGS",
+    "SGS",
+    "SGS"
+  ],
+  "result": {
+    "id": "torsion:bypass_pipe",
+    "count": 4
+  }
+}

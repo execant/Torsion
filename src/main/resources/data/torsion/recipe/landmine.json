@@ -1,0 +1,18 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "P": "minecraft:stone_pressure_plate",
+    "R": "minecraft:redstone",
+    "G": "minecraft:gold_ingot",
+    "S": "#c:ingots/steel",
+    "I": "torsion:igniter"
+  },
+  "pattern": [
+    " P ",
+    "RGR",
+    "SIS"
+  ],
+  "result": {
+    "id": "torsion:landmine"
+  }
+}

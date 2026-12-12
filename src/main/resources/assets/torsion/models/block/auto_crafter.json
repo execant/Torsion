@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "torsion:block/auto_crafter_side",
+    "top": "torsion:block/auto_crafter_top",
+    "bottom": "torsion:block/auto_crafter_bottom"
+  }
+}

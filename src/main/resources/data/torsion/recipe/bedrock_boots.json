@@ -1,0 +1,20 @@
+{
+  "type": "torsion:forging",
+  "key": {
+    "B": "torsion:bedrock_alloy_ingot"
+  },
+  "pattern": [
+    "B B",
+    "B B"
+  ],
+  "result": {
+    "id": "torsion:bedrock_boots",
+    "components": {
+      "minecraft:enchantments": {
+        "minecraft:feather_falling": 4
+      }
+    }
+  },
+  "temperature": 1200,
+  "interval": 4
+}

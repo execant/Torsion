@@ -1,0 +1,17 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "s": "#c:ingots/steel",
+    "p": "torsion:base_panel",
+    "c": "torsion:circuit_board",
+    "n": "torsion:sonar_unit"
+  },
+  "pattern": [
+    "sps",
+    "pcp",
+    "sns"
+  ],
+  "result": {
+    "id": "torsion:cave_scanner"
+  }
+}

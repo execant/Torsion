@@ -1,0 +1,15 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "S": "#c:ingots/steel",
+    "P": "torsion:base_panel"
+  },
+  "pattern": [
+    "S S",
+    "SPS",
+    "S S"
+  ],
+  "result": {
+    "id": "torsion:drying_bed"
+  }
+}

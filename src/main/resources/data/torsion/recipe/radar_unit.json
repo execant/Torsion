@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "S": "#c:ingots/steel",
+    "R": "minecraft:redstone",
+    "G": "minecraft:gold_ingot",
+    "M": "torsion:dc_engine"
+  },
+  "pattern": [
+    "SSS",
+    " G ",
+    "RMR"
+  ],
+  "result": {
+    "id": "torsion:radar_unit"
+  }
+}

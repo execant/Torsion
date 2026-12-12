@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "R": "minecraft:redstone",
+    "G": "minecraft:gold_ingot",
+    "S": "#c:ingots/steel",
+    "E": "minecraft:ender_eye"
+  },
+  "pattern": [
+    "RER",
+    "GGG",
+    "SSS"
+  ],
+  "result": {
+    "id": "torsion:power_module",
+    "count": 2
+  }
+}

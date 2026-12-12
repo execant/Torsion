@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "front": "torsion:block/projector_front",
+    "side": "torsion:block/projector_side",
+    "top": "torsion:block/projector_top",
+    "bottom": "torsion:block/projector_bottom"
+  }
+}

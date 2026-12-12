@@ -1,0 +1,46 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "torsion:block/sorting_machine_shaft",
+    "west": "torsion:block/sorting_machine_west",
+    "south": "torsion:block/sorting_machine_south",
+    "east": "torsion:block/sorting_machine_east",
+    "north": "torsion:block/sorting_machine_shaft",
+    "up": "torsion:block/sorting_machine_top",
+    "down": "torsion:block/sorting_machine_bottom"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#north"
+        },
+        "south": {
+          "texture": "#south"
+        },
+        "east": {
+          "texture": "#east"
+        },
+        "west": {
+          "texture": "#west"
+        },
+        "up": {
+          "texture": "#up"
+        },
+        "down": {
+          "texture": "#down"
+        }
+      }
+    }
+  ]
+}

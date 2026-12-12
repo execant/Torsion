@@ -1,0 +1,19 @@
+{
+  "type": "torsion:alloying",
+  "main": "minecraft:sand",
+  "primary": {
+    "item": "torsion:aluminum_powder",
+    "rate": 0.25
+  },
+  "secondary": {
+    "item": "minecraft:blaze_powder",
+    "rate": 0.025
+  },
+  "temperature": 700,
+  "results": [
+    {
+      "id": "torsion:silicon_dust"
+    }
+  ],
+  "bonus": 0.8
+}

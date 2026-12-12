@@ -1,0 +1,18 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "s": "#c:ingots/steel",
+    "h": "torsion:rotor_hub",
+    "g": "minecraft:glass_pane",
+    "b": "torsion:drive_belt",
+    "p": "torsion:base_panel"
+  },
+  "pattern": [
+    "shs",
+    "gbg",
+    "php"
+  ],
+  "result": {
+    "id": "torsion:van_de_graaff"
+  }
+}

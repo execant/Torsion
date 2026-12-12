@@ -1,0 +1,15 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "B": "minecraft:smooth_stone_slab",
+    "S": "torsion:stone_rod"
+  },
+  "pattern": [
+    "BSB",
+    "BBB"
+  ],
+  "result": {
+    "id": "torsion:stone_shaft",
+    "count": 8
+  }
+}

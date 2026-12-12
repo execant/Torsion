@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "torsion:block/air_gun_side",
+    "north": "torsion:block/air_gun_front",
+    "south": "torsion:block/air_gun_back",
+    "east": "torsion:block/air_gun_side",
+    "west": "torsion:block/air_gun_side",
+    "up": "torsion:block/air_gun_back",
+    "down": "torsion:block/air_gun_back"
+  }
+}

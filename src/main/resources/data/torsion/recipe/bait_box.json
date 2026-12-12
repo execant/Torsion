@@ -1,0 +1,15 @@
+{
+  "type": "torsion:engineering",
+  "key": {
+    "B": "minecraft:iron_bars",
+    "A": "torsion:auto_breeder"
+  },
+  "pattern": [
+    "BBB",
+    "BAB",
+    "BBB"
+  ],
+  "result": {
+    "id": "torsion:bait_box"
+  }
+}

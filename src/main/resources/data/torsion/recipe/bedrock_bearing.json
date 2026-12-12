@@ -1,0 +1,17 @@
+{
+  "type": "torsion:forging",
+  "key": {
+    "L": "torsion:bedrock_dust",
+    "S": "torsion:steel_bearing"
+  },
+  "pattern": [
+    "LLL",
+    "LSL",
+    "LLL"
+  ],
+  "result": {
+    "id": "torsion:bedrock_bearing"
+  },
+  "temperature": 1000,
+  "interval": 2
+}
